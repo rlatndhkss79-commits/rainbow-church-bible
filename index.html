@@ -427,6 +427,16 @@ body.show-en .ven{display:block;}
 .foot-title{margin:0 0 4px; font-family:var(--font-title); font-size:1rem; font-weight:700; color:var(--forest);}
 .foot-desc{margin:0 0 8px; font-size:.76rem; color:var(--muted); line-height:1.65;}
 .foot-note{margin:10px 0 0; font-size:.72rem; color:var(--muted);}
+/* ══ v1.3.0: 무지개교회 로고 엠블럼 · 원탭 설치 ══ */
+.masthead-brand{display:flex; align-items:center; justify-content:center; gap:10px; margin:2px 0 0;}
+.mast-emblem{flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; width:56px; height:56px; padding:4px; border-radius:50%; background:#FAF8F3; box-shadow:0 0 0 2px rgba(184,146,74,.9), 0 4px 14px rgba(0,0,0,.24);}
+.mast-emblem svg{display:block; width:100%; height:100%;}
+.instbtn.ready{background:rgba(184,146,74,.34); box-shadow:0 0 0 2px rgba(184,146,74,.45);}
+.insthint{margin:6px 0 0; font-size:.74rem; color:var(--on-night-soft); letter-spacing:.01em;}
+.instkeystone{margin:0 0 8px; padding:8px 10px; border-radius:9px; background:var(--forest-tint); font-size:.86rem; line-height:1.6; color:var(--ink); word-break:keep-all;}
+.instkeystone b{color:var(--forest);}
+@media (max-width:420px){ .mast-emblem{width:48px; height:48px; padding:3px;} .masthead-brand{gap:8px;} }
+@media (max-width:360px){ .mast-emblem{width:40px; height:40px;} .masthead-brand{gap:6px;} .masthead-title{font-size:1.16rem;} }
 
 
 /* ══ 무지개교회 주보 · 7색 무지개 아치 헤어라인 (남색·주황 없음) ══ */
@@ -623,10 +633,11 @@ body.show-en .ven{display:block;}
     <rect x="0" y="252" width="1200" height="48" fill="url(#mgScrim)"/>
   </svg>
   <div class="masthead-in">
-    <h1 class="masthead-title">무지개교회 성경과 찬송</h1>
+    <div class="masthead-brand"><span class="mast-emblem" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-92 -92 184 172" aria-hidden="true" focusable="false"><g fill="#DA2024"><g transform="translate(-71.15 58.66) scale(0.04015 -0.02248)"><path transform="translate(0 0)" d="M449 685Q502 685 555.5 670.5Q609 656 618 656Q638 656 656 685H686L635 451L603 457Q606 476 606 492Q606 565 571.0 607.5Q536 650 475 650Q396 650 329.5 575.0Q263 500 229.0 400.0Q195 300 195 209Q195 127 235.0 81.0Q275 35 345 35Q377 35 406.5 43.5Q436 52 456.0 62.5Q476 73 497.0 91.5Q518 110 527.0 120.0Q536 130 550 147Q553 151 555 153L585 131Q543 74 507 47Q421 -18 313 -18Q191 -18 116.0 53.5Q41 125 41 241Q41 423 161.5 554.0Q282 685 449 685Z"/><path transform="translate(620 0)" d="M220 283Q252 328 271.0 353.0Q290 378 318.0 407.0Q346 436 373.5 449.0Q401 462 432 462Q467 462 487.5 442.0Q508 422 508 387Q508 356 478 265L420 87Q417 78 417 75Q417 70 423.0 64.5Q429 59 434 59Q451 59 509 142L531 127Q481 50 445.5 20.5Q410 -9 364 -9Q335 -9 316.5 7.0Q298 23 298 49Q298 83 311.0 130.5Q324 178 357 275Q366 300 370 313Q386 357 386 369Q386 377 379.5 383.5Q373 390 364 390Q325 390 263 301Q225 246 202.0 189.0Q179 132 141 0H20L174 567Q182 597 182 610Q182 628 175.0 636.0Q168 644 149 644Q135 644 119 642V669Q216 677 327 699Z"/><path transform="translate(1166 0)" d="M491 133 512 120Q437 -9 351 -9Q286 -9 286 51Q286 88 310 161Q233 53 196.5 22.0Q160 -9 110 -9Q35 -9 35 65Q35 101 56 173L96 306Q110 351 110 379Q110 394 99.0 399.5Q88 405 54 407V434Q114 436 263 462L169 154Q154 104 154 88Q154 63 175 63Q203 63 248 118Q291 172 319.5 238.5Q348 305 390 449H508L430 181Q405 95 405 76Q405 59 419 59Q442 59 491 133Z"/><path transform="translate(1696 0)" d="M361 323Q341 323 322.5 342.0Q304 361 301 361Q279 361 241.0 293.5Q203 226 164 104Q160 89 131 0H10Q112 343 112 382Q112 396 102.0 400.5Q92 405 58 407V434Q189 445 258 462L192 253Q251 372 288.0 417.0Q325 462 363 462Q389 462 404.5 444.0Q420 426 420 396Q420 364 403.0 343.5Q386 323 361 323Z"/><path transform="translate(2096 0)" d="M300 429Q265 429 235.5 393.0Q206 357 188.5 307.0Q171 257 161.5 211.5Q152 166 152 141Q152 101 172.5 76.0Q193 51 225.0 51.0Q257 51 284.0 71.0Q311 91 347 141L375 123Q331 60 301 35Q245 -13 177.0 -13.0Q109 -13 66.5 29.0Q24 71 24 138Q24 258 113.5 360.0Q203 462 309 462Q358 462 389.5 437.0Q421 412 421 372Q421 341 403.5 321.5Q386 302 359 302Q334 302 317.5 317.0Q301 332 301 354Q301 369 311.5 388.5Q322 408 322 412Q322 429 300 429Z"/><path transform="translate(2524 0)" d="M220 283Q252 328 271.0 353.0Q290 378 318.0 407.0Q346 436 373.5 449.0Q401 462 432 462Q467 462 487.5 442.0Q508 422 508 387Q508 356 478 265L420 87Q417 78 417 75Q417 70 423.0 64.5Q429 59 434 59Q451 59 509 142L531 127Q481 50 445.5 20.5Q410 -9 364 -9Q335 -9 316.5 7.0Q298 23 298 49Q298 83 311.0 130.5Q324 178 357 275Q366 300 370 313Q386 357 386 369Q386 377 379.5 383.5Q373 390 364 390Q325 390 263 301Q225 246 202.0 189.0Q179 132 141 0H20L174 567Q182 597 182 610Q182 628 175.0 636.0Q168 644 149 644Q135 644 119 642V669Q216 677 327 699Z"/></g></g><defs><linearGradient id="hille" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C9A42"/><stop offset="0.42" stop-color="#3FB248"/><stop offset="0.72" stop-color="#9BD46C"/><stop offset="0.9" stop-color="#D8E79C"/><stop offset="1" stop-color="#EFF0B4" stop-opacity="0"/></linearGradient></defs><path d="M -54 27 C -47 20 -41 6 -36 -1 C -33.5 -5.5 -30.5 -5.5 -28 0 C -24.5 7 -21 12 -18.5 16 C -15.5 6 -9.5 -14 -5 -33 C -3.2 -40.5 0.8 -41.5 4 -35 C 8.5 -22 11.5 -3 14.5 13 C 17.5 3 23.5 -12 27 -18 C 29.5 -22.5 32.5 -22.5 35 -18 C 39.5 -9 45 11 51 27 Z" fill="url(#hille)"/><path d="M-75.07 33.97 L-76.59 30.4 L-55.4 21.99 L-54.3 24.57 Z" fill="#E4292C"/><path d="M-76.21 31.33 L-77.6 27.71 L-56.13 20.04 L-55.12 22.66 Z" fill="#E62F2B"/><path d="M-77.26 28.65 L-78.52 24.98 L-56.79 18.07 L-55.88 20.73 Z" fill="#E8352B"/><path d="M-78.21 25.94 L-79.35 22.23 L-57.39 16.08 L-56.57 18.76 Z" fill="#EA3C2A"/><path d="M-79.07 23.2 L-80.07 19.45 L-57.92 14.07 L-57.19 16.78 Z" fill="#EC422A"/><path d="M-79.83 20.42 L-80.7 16.64 L-58.37 12.04 L-57.74 14.77 Z" fill="#EE4829"/><path d="M-80.49 17.62 L-81.23 13.81 L-58.76 9.99 L-58.22 12.75 Z" fill="#EF4F28"/><path d="M-81.06 14.8 L-81.67 10.97 L-59.07 7.93 L-58.63 10.71 Z" fill="#F05726"/><path d="M-81.53 11.97 L-82 8.11 L-59.31 5.87 L-58.97 8.66 Z" fill="#F15F25"/><path d="M-81.89 9.11 L-82.23 5.25 L-59.48 3.79 L-59.23 6.59 Z" fill="#F26723"/><path d="M-82.16 6.25 L-82.37 2.37 L-59.58 1.72 L-59.43 4.52 Z" fill="#F36F22"/><path d="M-82.33 3.38 L-82.4 -0.5 L-59.6 -0.36 L-59.55 2.44 Z" fill="#F47720"/><path d="M-82.4 0.5 L-82.33 -3.38 L-59.55 -2.44 L-59.6 0.36 Z" fill="#F47F20"/><path d="M-82.37 -2.37 L-82.16 -6.25 L-59.43 -4.52 L-59.58 -1.72 Z" fill="#F58722"/><path d="M-82.23 -5.25 L-81.89 -9.11 L-59.23 -6.59 L-59.48 -3.79 Z" fill="#F68F24"/><path d="M-82 -8.11 L-81.53 -11.97 L-58.97 -8.66 L-59.31 -5.87 Z" fill="#F79626"/><path d="M-81.67 -10.97 L-81.06 -14.8 L-58.63 -10.71 L-59.07 -7.93 Z" fill="#F89E28"/><path d="M-81.23 -13.81 L-80.49 -17.62 L-58.22 -12.75 L-58.76 -9.99 Z" fill="#F9A62A"/><path d="M-80.7 -16.64 L-79.83 -20.42 L-57.74 -14.77 L-58.37 -12.04 Z" fill="#F9AF27"/><path d="M-80.07 -19.45 L-79.07 -23.2 L-57.19 -16.78 L-57.92 -14.07 Z" fill="#FAB725"/><path d="M-79.35 -22.23 L-78.21 -25.94 L-56.57 -18.76 L-57.39 -16.08 Z" fill="#FAC022"/><path d="M-78.52 -24.98 L-77.26 -28.65 L-55.88 -20.73 L-56.79 -18.07 Z" fill="#FAC81F"/><path d="M-77.6 -27.71 L-76.21 -31.33 L-55.12 -22.66 L-56.13 -20.04 Z" fill="#FBD11C"/><path d="M-76.59 -30.4 L-75.07 -33.97 L-54.3 -24.57 L-55.4 -21.99 Z" fill="#FBD61A"/><path d="M-75.48 -33.05 L-73.84 -36.57 L-53.41 -26.45 L-54.59 -23.91 Z" fill="#FBD918"/><path d="M-74.28 -35.67 L-72.52 -39.13 L-52.45 -28.3 L-53.73 -25.8 Z" fill="#FADC15"/><path d="M-72.99 -38.24 L-71.11 -41.64 L-51.43 -30.11 L-52.79 -27.66 Z" fill="#FADF13"/><path d="M-71.61 -40.76 L-69.61 -44.09 L-50.35 -31.89 L-51.8 -29.48 Z" fill="#FAE211"/><path d="M-70.14 -43.24 L-68.03 -46.49 L-49.21 -33.63 L-50.74 -31.27 Z" fill="#F9E50E"/><path d="M-68.59 -45.66 L-66.37 -48.84 L-48 -35.33 L-49.61 -33.03 Z" fill="#F9E80C"/><path d="M-66.96 -48.03 L-64.62 -51.13 L-46.74 -36.98 L-48.43 -34.74 Z" fill="#F8E80E"/><path d="M-65.24 -50.33 L-62.8 -53.35 L-45.42 -38.59 L-47.19 -36.41 Z" fill="#F7E90F"/><path d="M-63.44 -52.58 L-60.9 -55.51 L-44.05 -40.15 L-45.89 -38.03 Z" fill="#F7E911"/><path d="M-61.57 -54.76 L-58.92 -57.6 L-42.62 -41.66 L-44.53 -39.61 Z" fill="#F6EA13"/><path d="M-59.62 -56.88 L-56.88 -59.62 L-41.14 -43.12 L-43.12 -41.14 Z" fill="#F5EA14"/><path d="M-57.6 -58.92 L-54.76 -61.57 L-39.61 -44.53 L-41.66 -42.62 Z" fill="#F4EB16"/><path d="M-55.51 -60.9 L-52.58 -63.44 L-38.03 -45.89 L-40.15 -44.05 Z" fill="#F3EB18"/><path d="M-53.35 -62.8 L-50.33 -65.24 L-36.41 -47.19 L-38.59 -45.42 Z" fill="#F2EC19"/><path d="M-51.13 -64.62 L-48.03 -66.96 L-34.74 -48.43 L-36.98 -46.74 Z" fill="#EEEA1B"/><path d="M-48.84 -66.37 L-45.66 -68.59 L-33.03 -49.61 L-35.33 -48 Z" fill="#E6E71E"/><path d="M-46.49 -68.03 L-43.24 -70.14 L-31.27 -50.74 L-33.63 -49.21 Z" fill="#DEE421"/><path d="M-44.09 -69.61 L-40.76 -71.61 L-29.48 -51.8 L-31.89 -50.35 Z" fill="#D6E124"/><path d="M-41.64 -71.11 L-38.24 -72.99 L-27.66 -52.79 L-30.11 -51.43 Z" fill="#CFDE27"/><path d="M-39.13 -72.52 L-35.67 -74.28 L-25.8 -53.73 L-28.3 -52.45 Z" fill="#C7DB2A"/><path d="M-36.57 -73.84 L-33.05 -75.48 L-23.91 -54.59 L-26.45 -53.41 Z" fill="#BFD82D"/><path d="M-33.97 -75.07 L-30.4 -76.59 L-21.99 -55.4 L-24.57 -54.3 Z" fill="#B7D530"/><path d="M-31.33 -76.21 L-27.71 -77.6 L-20.04 -56.13 L-22.66 -55.12 Z" fill="#AFD234"/><path d="M-28.65 -77.26 L-24.98 -78.52 L-18.07 -56.79 L-20.73 -55.88 Z" fill="#A7D037"/><path d="M-25.94 -78.21 L-22.23 -79.35 L-16.08 -57.39 L-18.76 -56.57 Z" fill="#9ECD3B"/><path d="M-23.2 -79.07 L-19.45 -80.07 L-14.07 -57.92 L-16.78 -57.19 Z" fill="#96CB3F"/><path d="M-20.42 -79.83 L-16.64 -80.7 L-12.04 -58.37 L-14.77 -57.74 Z" fill="#8EC842"/><path d="M-17.62 -80.49 L-13.81 -81.23 L-9.99 -58.76 L-12.75 -58.22 Z" fill="#86C646"/><path d="M-14.8 -81.06 L-10.97 -81.67 L-7.93 -59.07 L-10.71 -58.63 Z" fill="#7FC449"/><path d="M-11.97 -81.53 L-8.11 -82 L-5.87 -59.31 L-8.66 -58.97 Z" fill="#78C24C"/><path d="M-9.11 -81.89 L-5.25 -82.23 L-3.79 -59.48 L-6.59 -59.23 Z" fill="#71C04F"/><path d="M-6.25 -82.16 L-2.37 -82.37 L-1.72 -59.58 L-4.52 -59.43 Z" fill="#6ABD52"/><path d="M-3.38 -82.33 L0.5 -82.4 L0.36 -59.6 L-2.44 -59.55 Z" fill="#63BB55"/><path d="M-0.5 -82.4 L3.38 -82.33 L2.44 -59.55 L-0.36 -59.6 Z" fill="#5CB958"/><path d="M2.37 -82.37 L6.25 -82.16 L4.52 -59.43 L1.72 -59.58 Z" fill="#56B85E"/><path d="M5.25 -82.23 L9.11 -81.89 L6.59 -59.23 L3.79 -59.48 Z" fill="#53B866"/><path d="M8.11 -82 L11.97 -81.53 L8.66 -58.97 L5.87 -59.31 Z" fill="#50B86E"/><path d="M10.97 -81.67 L14.8 -81.06 L10.71 -58.63 L7.93 -59.07 Z" fill="#4DB976"/><path d="M13.81 -81.23 L17.62 -80.49 L12.75 -58.22 L9.99 -58.76 Z" fill="#4AB97E"/><path d="M16.64 -80.7 L20.42 -79.83 L14.77 -57.74 L12.04 -58.37 Z" fill="#47B986"/><path d="M19.45 -80.07 L23.2 -79.07 L16.78 -57.19 L14.07 -57.92 Z" fill="#44BA8F"/><path d="M22.23 -79.35 L25.94 -78.21 L18.76 -56.57 L16.08 -57.39 Z" fill="#43BC9A"/><path d="M24.98 -78.52 L28.65 -77.26 L20.73 -55.88 L18.07 -56.79 Z" fill="#41BEA4"/><path d="M27.71 -77.6 L31.33 -76.21 L22.66 -55.12 L20.04 -56.13 Z" fill="#3FC0AF"/><path d="M30.4 -76.59 L33.97 -75.07 L24.57 -54.3 L21.99 -55.4 Z" fill="#3EC2B9"/><path d="M33.05 -75.48 L36.57 -73.84 L26.45 -53.41 L23.91 -54.59 Z" fill="#3CC4C4"/><path d="M35.67 -74.28 L39.13 -72.52 L28.3 -52.45 L25.8 -53.73 Z" fill="#3CC5CC"/><path d="M38.24 -72.99 L41.64 -71.11 L30.11 -51.43 L27.66 -52.79 Z" fill="#3CC6D5"/><path d="M40.76 -71.61 L44.09 -69.61 L31.89 -50.35 L29.48 -51.8 Z" fill="#3DC7DD"/><path d="M43.24 -70.14 L46.49 -68.03 L33.63 -49.21 L31.27 -50.74 Z" fill="#3DC8E5"/><path d="M45.66 -68.59 L48.84 -66.37 L35.33 -48 L33.03 -49.61 Z" fill="#3DC9EE"/><path d="M48.03 -66.96 L51.13 -64.62 L36.98 -46.74 L34.74 -48.43 Z" fill="#3CC6F0"/><path d="M50.33 -65.24 L53.35 -62.8 L38.59 -45.42 L36.41 -47.19 Z" fill="#3AC1ED"/><path d="M52.58 -63.44 L55.51 -60.9 L40.15 -44.05 L38.03 -45.89 Z" fill="#37BBEA"/><path d="M54.76 -61.57 L57.6 -58.92 L41.66 -42.62 L39.61 -44.53 Z" fill="#35B6E6"/><path d="M56.88 -59.62 L59.62 -56.88 L43.12 -41.14 L41.14 -43.12 Z" fill="#32B0E3"/><path d="M58.92 -57.6 L61.57 -54.76 L44.53 -39.61 L42.62 -41.66 Z" fill="#30ABE0"/><path d="M60.9 -55.51 L63.44 -52.58 L45.89 -38.03 L44.05 -40.15 Z" fill="#2DA5DB"/><path d="M62.8 -53.35 L65.24 -50.33 L47.19 -36.41 L45.42 -38.59 Z" fill="#299ED6"/><path d="M64.62 -51.13 L66.96 -48.03 L48.43 -34.74 L46.74 -36.98 Z" fill="#2597D1"/><path d="M66.37 -48.84 L68.59 -45.66 L49.61 -33.03 L48 -35.33 Z" fill="#2090CC"/><path d="M68.03 -46.49 L70.14 -43.24 L50.74 -31.27 L49.21 -33.63 Z" fill="#1C89C7"/><path d="M69.61 -44.09 L71.61 -40.76 L51.8 -29.48 L50.35 -31.89 Z" fill="#1882C2"/><path d="M71.11 -41.64 L72.99 -38.24 L52.79 -27.66 L51.43 -30.11 Z" fill="#157DBE"/><path d="M72.52 -39.13 L74.28 -35.67 L53.73 -25.8 L52.45 -28.3 Z" fill="#1379BC"/><path d="M73.84 -36.57 L75.48 -33.05 L54.59 -23.91 L53.41 -26.45 Z" fill="#1076BB"/><path d="M75.07 -33.97 L76.59 -30.4 L55.4 -21.99 L54.3 -24.57 Z" fill="#0E72B9"/><path d="M76.21 -31.33 L77.6 -27.71 L56.13 -20.04 L55.12 -22.66 Z" fill="#0C6EB7"/><path d="M77.26 -28.65 L78.52 -24.98 L56.79 -18.07 L55.88 -20.73 Z" fill="#096BB6"/><path d="M78.21 -25.94 L79.35 -22.23 L57.39 -16.08 L56.57 -18.76 Z" fill="#0767B4"/><path d="M79.07 -23.2 L80.07 -19.45 L57.92 -14.07 L57.19 -16.78 Z" fill="#0A65B3"/><path d="M79.83 -20.42 L80.7 -16.64 L58.37 -12.04 L57.74 -14.77 Z" fill="#1264B3"/><path d="M80.49 -17.62 L81.23 -13.81 L58.76 -9.99 L58.22 -12.75 Z" fill="#1963B3"/><path d="M81.06 -14.8 L81.67 -10.97 L59.07 -7.93 L58.63 -10.71 Z" fill="#2162B2"/><path d="M81.53 -11.97 L82 -8.11 L59.31 -5.87 L58.97 -8.66 Z" fill="#2961B2"/><path d="M81.89 -9.11 L82.23 -5.25 L59.48 -3.79 L59.23 -6.59 Z" fill="#3060B2"/><path d="M82.16 -6.25 L82.37 -2.37 L59.58 -1.72 L59.43 -4.52 Z" fill="#385FB2"/><path d="M82.33 -3.38 L82.4 0.5 L59.6 0.36 L59.55 -2.44 Z" fill="#405FB2"/><path d="M82.4 -0.5 L82.33 3.38 L59.55 2.44 L59.6 -0.36 Z" fill="#485EB1"/><path d="M82.37 2.37 L82.16 6.25 L59.43 4.52 L59.58 1.72 Z" fill="#4F5DB0"/><path d="M82.23 5.25 L81.89 9.11 L59.23 6.59 L59.48 3.79 Z" fill="#575DB0"/><path d="M82 8.11 L81.53 11.97 L58.97 8.66 L59.31 5.87 Z" fill="#5E5CAF"/><path d="M81.67 10.97 L81.06 14.8 L58.63 10.71 L59.07 7.93 Z" fill="#665BAE"/><path d="M81.23 13.81 L80.49 17.62 L58.22 12.75 L58.76 9.99 Z" fill="#6D5BAE"/><path d="M80.7 16.64 L79.83 20.42 L57.74 14.77 L58.37 12.04 Z" fill="#735CAF"/><path d="M80.07 19.45 L79.07 23.2 L57.19 16.78 L57.92 14.07 Z" fill="#795DB0"/><path d="M79.35 22.23 L78.21 25.94 L56.57 18.76 L57.39 16.08 Z" fill="#7F5DB0"/><path d="M78.52 24.98 L77.26 28.65 L55.88 20.73 L56.79 18.07 Z" fill="#855EB1"/><path d="M77.6 27.71 L76.21 31.33 L55.12 22.66 L56.13 20.04 Z" fill="#8B5FB2"/><path d="M76.59 30.4 L75.07 33.97 L54.3 24.57 L55.4 21.99 Z" fill="#9060B2"/><circle cx="64.86" cy="28.88" r="11.4" fill="#9C63B4"/><circle cx="-64.86" cy="28.88" r="3.2" fill="#E3262C"/><g fill="#241A0C" stroke="#241A0C" stroke-width="2.13" stroke-linejoin="round"><path d="M41 320H879V213H41ZM390 252H523V-89H390ZM137 792H779V419H137ZM649 688H268V523H649Z" transform="translate(-51.07 -49.32) rotate(-46) scale(0.01580 -0.01580) translate(-460 -351.5)"/><path d="M264 691H370V587Q370 507 353.5 430.0Q337 353 304.5 285.5Q272 218 223.0 166.5Q174 115 109 85L33 190Q91 217 134.5 260.0Q178 303 206.5 356.5Q235 410 249.5 469.5Q264 529 264 587ZM293 691H398V587Q398 532 412.5 475.5Q427 419 455.0 368.5Q483 318 526.0 278.0Q569 238 628 214L555 108Q489 137 440.0 186.0Q391 235 358.0 299.0Q325 363 309.0 436.5Q293 510 293 587ZM70 749H590V639H70ZM676 837H809V-89H676Z" transform="translate(-30.01 -64.35) rotate(-25) scale(0.01580 -0.01580) translate(-421 -374)"/><path d="M707 838H833V-88H707ZM589 489H743V382H589ZM313 724H441Q441 626 424.5 538.0Q408 450 370.0 371.5Q332 293 267.5 225.5Q203 158 106 101L29 194Q134 256 196.5 330.5Q259 405 286.0 495.5Q313 586 313 697ZM75 724H352V618H75ZM501 814H626V-48H501Z" transform="translate(-3.72 -70.9) rotate(-3) scale(0.01580 -0.01580) translate(-431 -375)"/><path d="M122 759H708V653H122ZM41 131H879V23H41ZM217 422H348V96H217ZM670 759H803V669Q803 613 801.5 549.5Q800 486 793.5 410.0Q787 334 771 241L639 254Q662 386 666.0 486.5Q670 587 670 669ZM446 422H576V96H446Z" transform="translate(25.44 -66.28) rotate(21) scale(0.01580 -0.01580) translate(-460 -391)"/><path d="M275 274H408V124H275ZM680 837H813V-89H680ZM61 65 45 173Q129 173 228.0 174.0Q327 175 431.5 181.0Q536 187 633 200L642 104Q541 86 438.5 77.5Q336 69 240.0 67.0Q144 65 61 65ZM63 735H621V631H63ZM342 595Q410 595 462.0 573.0Q514 551 543.5 512.0Q573 473 573 421Q573 370 543.5 330.5Q514 291 462.0 269.0Q410 247 342 247Q274 247 222.0 269.0Q170 291 140.5 330.5Q111 370 111 421Q111 473 140.5 512.0Q170 551 222.0 573.0Q274 595 342 595ZM342 495Q296 495 267.0 475.5Q238 456 238 421Q238 385 267.0 366.0Q296 347 342 347Q388 347 417.0 366.0Q446 385 446 421Q446 456 417.0 475.5Q388 495 342 495ZM275 834H409V675H275Z" transform="translate(51.93 -48.42) rotate(47) scale(0.01580 -0.01580) translate(-429 -374)"/></g><g fill="#FFFFFF"><path fill="#FFFFFF" d="M41 320H879V213H41ZM390 252H523V-89H390ZM137 792H779V419H137ZM649 688H268V523H649Z" transform="translate(-51.07 -49.32) rotate(-46) scale(0.01580 -0.01580) translate(-460 -351.5)"/><path fill="#FFFFFF" d="M264 691H370V587Q370 507 353.5 430.0Q337 353 304.5 285.5Q272 218 223.0 166.5Q174 115 109 85L33 190Q91 217 134.5 260.0Q178 303 206.5 356.5Q235 410 249.5 469.5Q264 529 264 587ZM293 691H398V587Q398 532 412.5 475.5Q427 419 455.0 368.5Q483 318 526.0 278.0Q569 238 628 214L555 108Q489 137 440.0 186.0Q391 235 358.0 299.0Q325 363 309.0 436.5Q293 510 293 587ZM70 749H590V639H70ZM676 837H809V-89H676Z" transform="translate(-30.01 -64.35) rotate(-25) scale(0.01580 -0.01580) translate(-421 -374)"/><path fill="#FFFFFF" d="M707 838H833V-88H707ZM589 489H743V382H589ZM313 724H441Q441 626 424.5 538.0Q408 450 370.0 371.5Q332 293 267.5 225.5Q203 158 106 101L29 194Q134 256 196.5 330.5Q259 405 286.0 495.5Q313 586 313 697ZM75 724H352V618H75ZM501 814H626V-48H501Z" transform="translate(-3.72 -70.9) rotate(-3) scale(0.01580 -0.01580) translate(-431 -375)"/><path fill="#FFFFFF" d="M122 759H708V653H122ZM41 131H879V23H41ZM217 422H348V96H217ZM670 759H803V669Q803 613 801.5 549.5Q800 486 793.5 410.0Q787 334 771 241L639 254Q662 386 666.0 486.5Q670 587 670 669ZM446 422H576V96H446Z" transform="translate(25.44 -66.28) rotate(21) scale(0.01580 -0.01580) translate(-460 -391)"/><path fill="#FFFFFF" d="M275 274H408V124H275ZM680 837H813V-89H680ZM61 65 45 173Q129 173 228.0 174.0Q327 175 431.5 181.0Q536 187 633 200L642 104Q541 86 438.5 77.5Q336 69 240.0 67.0Q144 65 61 65ZM63 735H621V631H63ZM342 595Q410 595 462.0 573.0Q514 551 543.5 512.0Q573 473 573 421Q573 370 543.5 330.5Q514 291 462.0 269.0Q410 247 342 247Q274 247 222.0 269.0Q170 291 140.5 330.5Q111 370 111 421Q111 473 140.5 512.0Q170 551 222.0 573.0Q274 595 342 595ZM342 495Q296 495 267.0 475.5Q238 456 238 421Q238 385 267.0 366.0Q296 347 342 347Q388 347 417.0 366.0Q446 385 446 421Q446 456 417.0 475.5Q388 495 342 495ZM275 834H409V675H275Z" transform="translate(51.93 -48.42) rotate(47) scale(0.01580 -0.01580) translate(-429 -374)"/></g></svg></span><h1 class="masthead-title">무지개교회 성경과 찬송</h1></div>
     <p class="masthead-sub">무지개교회 · 무지개 언약과 푸른 초장 — 개역한글·KJV 성경과 찬송·악보</p>
     <p class="masthead-motto">“인생의 방황은 하나님을 만나면 끝나고, 신앙의 방황은 좋은교회를 만나면 끝납니다.”</p>
     <div class="instwrap"><button type="button" class="instbtn" id="installBtn" aria-haspopup="dialog"><span aria-hidden="true">📱</span> 홈 화면에 앱 설치</button></div>
+    <p class="insthint" id="installHint" hidden>한 번 누르면 설치 창이 바로 열려요</p>
   </div>
 </header>
 
@@ -1519,7 +1530,7 @@ body.show-en .ven{display:block;}
     <p class="foot-desc">찬송은 퍼블릭 도메인 전통 찬송 9곡(이번 주 찬송 173장 포함)이며, 악보는 The Open Hymnal Project(openhymnal.org)와 Mobile Hymns(mobilehymns.org), Small Church Music(smallchurchmusic.com)이 퍼블릭 도메인으로 공개한 악보입니다. 찰리 커크 말씀 공부 16편은 유튜브 원 영상으로 연결되는 링크와 공부 안내만 담았습니다.</p>
     <p class="foot-desc"><b>저작권 보호를 위해 넣지 않은 것</b> — 개역개정(대한성서공회) 본문과 소제목, 새찬송가 79장(How Great Thou Art, Stuart Hine d. 1989), 현대 찬양 3곡(선한 능력으로 · 야곱의 축복 · 나의 가는 길)의 가사·악보, 사도신경 새번역(2007).</p>
     <button type="button" class="instbtn ghost" id="installBtn2" aria-haspopup="dialog"><span aria-hidden="true">📱</span> 홈 화면에 앱 설치</button>
-    <p class="foot-note">무지개교회 성도들의 개인 묵상·예배용 · 한 번 열면 인터넷 없이도 열립니다 · v1.2.1 · 2026-12-26</p>
+    <p class="foot-note">무지개교회 성도들의 개인 묵상·예배용 · 한 번 열면 인터넷 없이도 열립니다 · v1.3.0 · 2026-12-26</p>
   </footer>
 </main>
 
@@ -2645,7 +2656,7 @@ wire();
 showSub('kirk');
 
 
-/* ── 홈 화면에 앱 설치 (PWA) ───────────────────────── */
+/* ── 홈 화면에 앱 설치 (PWA · 원탭 설치) ──────────────── */
 var installEvt = null;
 var lastFocusBeforeInstall = null;
 function isStandalone(){
@@ -2657,15 +2668,22 @@ function detectPlatform(){
   if(/Android/i.test(ua)) return 'android';
   return 'desktop';
 }
+function isAndroidInApp(){
+  var ua = (navigator.userAgent || '');
+  return /Android/i.test(ua) && /(KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|; wv\))/i.test(ua);
+}
 function installManualHTML(){
   var pf = detectPlatform();
   var iosTag = pf === 'ios' ? '<span class="insttag">지금 이 기기</span>' : '';
   var andTag = pf === 'android' ? '<span class="insttag">지금 이 기기</span>' : '';
+  var inapp = isAndroidInApp();
   return '<div class="inststeps">'
-    + '<div class="instcard' + (pf === 'android' ? ' mine' : '') + '"><h3>📱 안드로이드 · 크롬 / 삼성 인터넷' + andTag + '</h3><ol>'
-    + '<li>크롬은 오른쪽 위 <b>⋮</b> 메뉴, 삼성 인터넷은 아래 <b>≡</b> 메뉴를 누릅니다.</li>'
-    + '<li><b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 고릅니다.</li>'
-    + '<li><b>설치</b>(또는 추가)를 누르면 홈 화면에 ‘무지개교회 성경과 찬송’ 아이콘이 생깁니다.</li></ol></div>'
+    + '<div class="instcard' + (pf === 'android' ? ' mine' : '') + '"><h3>📱 안드로이드 · 크롬에서 한 번에 설치' + andTag + '</h3>'
+    + '<p class="instkeystone"><b>Chrome</b>에서 열면 이 앱 안의 <b>📱 홈 화면에 앱 설치</b> 버튼을 <b>한 번</b> 누르는 것으로 설치 창이 바로 뜨고, 주소표시줄 없는 진짜 앱으로 설치됩니다.</p><ol>'
+    + '<li>오른쪽 위 <b>⋮</b> 메뉴를 누릅니다.' + (inapp ? ' (지금은 앱 안 브라우저로 열려 있어 설치 창이 뜨지 않는 거예요.)' : '') + '</li>'
+    + '<li><b>Chrome에서 열기</b>(또는 <b>다른 브라우저로 열기 → Chrome</b>)를 누릅니다. 그 메뉴가 없으면 주소를 복사해 크롬 주소창에 붙여넣습니다.</li>'
+    + '<li>크롬에서 열린 화면의 <b>📱 홈 화면에 앱 설치</b> 버튼을 한 번 누르고, 뜨는 창에서 <b>설치</b>를 누릅니다.</li></ol>'
+    + '<p class="instnote">삼성 인터넷에서도 됩니다 — 아래 <b>≡</b> 메뉴의 <b>현재 페이지 추가 → 홈 화면</b> 또는 주소창 옆 <b>+</b> 아이콘을 누르세요. 다만 이 방법은 주소표시줄이 함께 보이는 바로가기 형태로 설치됩니다.</p></div>'
     + '<div class="instcard' + (pf === 'ios' ? ' mine' : '') + '"><h3>🍎 아이폰 · 아이패드 (사파리)' + iosTag + '</h3><ol>'
     + '<li>아이폰은 꼭 <b>사파리(Safari)</b>로 이 주소를 여세요. (크롬은 메뉴 ⋮ → ‘홈 화면에 추가’)</li>'
     + '<li>화면 아래 가운데의 <b>공유</b> 버튼(□ 안에 ↑)을 누릅니다.</li>'
@@ -2675,6 +2693,20 @@ function installManualHTML(){
     + '<li>브라우저 메뉴 → <b>저장 및 공유</b> → <b>바로 가기 만들기</b>로도 바탕화면에 둘 수 있습니다.</li></ol></div>'
     + '</div>'
     + '<p class="instnote">처음 한 번만 인터넷이 있으면 되고, 그 뒤에는 인터넷이 끊겨도 성경·찬송 가사·악보가 그대로 열립니다. 실제 설치는 이 주소가 <b>https</b>로 열릴 때 동작합니다.</p>';
+}
+/* ★ 원탭 설치: beforeinstallprompt 이벤트를 잡고 있으면 클릭 즉시 설치 창을 띄운다 */
+function installPromptNow(){
+  var ev = installEvt;
+  if(!ev) return false;
+  installEvt = null; syncInstallUI();
+  try{ ev.prompt(); }catch(e){ return false; }
+  if(ev.userChoice && ev.userChoice.then){
+    ev.userChoice.then(function(res){
+      /* 수락하면 브라우저가 설치를 진행하고 appinstalled 이벤트가 뒤따른다 */
+      if(res && res.outcome === 'accepted'){ hideInstallSheet(); }
+    }).catch(function(){});
+  }
+  return true;
 }
 function renderInstallSheet(){
   var body = $('#installBody'); if(!body) return;
@@ -2687,17 +2719,7 @@ function renderInstallSheet(){
     body.innerHTML = '<p class="instlead">이 브라우저는 설치를 바로 도와드릴 수 있어요. 아래 <b>지금 설치하기</b>를 누르면 설치 확인 창이 뜹니다.</p>'
       + '<button type="button" class="instgo" id="installGo">⬇️ 지금 설치하기</button>' + installManualHTML();
     var go = $('#installGo');
-    if(go) go.addEventListener('click', function(){
-      if(!installEvt) return;
-      var ev = installEvt; installEvt = null;
-      try{ ev.prompt(); }catch(e){}
-      if(ev.userChoice && ev.userChoice.then){
-        ev.userChoice.then(function(res){
-          if(res && res.outcome === 'accepted'){ hideInstallSheet(); }
-          else { renderInstallSheet(); }
-        });
-      } else { renderInstallSheet(); }
-    });
+    if(go) go.addEventListener('click', function(){ installPromptNow(); });
   } else {
     if(title) title.textContent = '📱 홈 화면에 앱 설치';
     body.innerHTML = '<p class="instlead">이 브라우저에서는 설치 창이 자동으로 뜨지 않아요. 아래 순서대로 하면 홈 화면에 앱처럼 둘 수 있습니다. (기기마다 한 번만 하면 됩니다.)</p>' + installManualHTML();
@@ -2717,25 +2739,37 @@ function hideInstallSheet(){
 }
 function syncInstallUI(){
   var done = isStandalone();
+  var ready = !!installEvt && !done;
   ['installBtn', 'installBtn2'].forEach(function(id){
     var b = document.getElementById(id); if(!b) return;
     b.classList.toggle('done', done);
-    b.setAttribute('aria-label', done ? '홈 화면 앱으로 이미 설치되어 열고 있습니다' : '홈 화면에 앱 설치');
+    b.classList.toggle('ready', ready);
+    b.setAttribute('aria-label', done ? '홈 화면 앱으로 이미 설치되어 열고 있습니다' : (ready ? '한 번 누르면 홈 화면 앱 설치 창이 열립니다' : '홈 화면에 앱 설치'));
+    b.title = ready ? '한 번 누르면 설치 창이 바로 열립니다' : '';
   });
+  var hint = document.getElementById('installHint');
+  if(hint) hint.hidden = !ready;
 }
 window.addEventListener('beforeinstallprompt', function(e){
   e.preventDefault(); installEvt = e; syncInstallUI();
-  if(!$('#installSheet').hidden) renderInstallSheet();
+  var sh = $('#installSheet');
+  if(sh && !sh.hidden) renderInstallSheet();
 });
 window.addEventListener('appinstalled', function(){
-  installEvt = null; hideInstallSheet();
+  installEvt = null; hideInstallSheet(); syncInstallUI();
   lsSet(PFX + 'installed', '1');
   showTtsNote('홈 화면에 앱이 설치되었어요. 이제 홈 화면의 아이콘을 눌러 바로 여세요.');
 });
+/* 머리띠·바닥글 설치 버튼: 설치 창을 잡고 있으면 한 번에 설치 창을 띄우고, 아니면 안내 시트 */
+function onInstallTap(){
+  if(isStandalone()){ openInstallSheet(); return; }
+  if(installEvt){ installPromptNow(); return; }
+  openInstallSheet();
+}
 (function wireInstall(){
   var b1 = $('#installBtn'), b2 = $('#installBtn2'), ic = $('#installClose'), sh = $('#installSheet');
-  if(b1) b1.addEventListener('click', openInstallSheet);
-  if(b2) b2.addEventListener('click', openInstallSheet);
+  if(b1) b1.addEventListener('click', onInstallTap);
+  if(b2) b2.addEventListener('click', onInstallTap);
   if(ic) ic.addEventListener('click', hideInstallSheet);
   if(sh) sh.addEventListener('click', function(e){ if(e.target === this) hideInstallSheet(); });
   document.addEventListener('keydown', function(e){ if((e.key === 'Escape' || e.keyCode === 27) && sh && !sh.hidden) hideInstallSheet(); });
