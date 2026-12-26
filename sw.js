@@ -1,5 +1,5 @@
 /* 무지개교회 · DTS 성경과 찬송 — 서비스 워커 (오프라인 캐시) */
-const CACHE = 'rainbow-church-bible-v1.0.0-2026-12-26';
+const CACHE = 'rainbow-church-bible-v1.1.0-2026-12-26';
 const ASSETS = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const ASSETS = [
   "./icon-512.png",
   "./icon-maskable-512.png",
   "./apple-touch-icon-180.png",
+  "./scores/h173.png",
   "./scores/h115.png",
   "./scores/h109.png",
   "./scores/h122.png",
