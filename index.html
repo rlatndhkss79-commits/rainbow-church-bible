@@ -75,8 +75,9 @@ button{font:inherit; color:inherit}
 a{color:var(--forest);}
 
 /* ── 머리띠: 방주 갈빗대 아래 숲속 수도원 예배당 ───────── */
-.masthead{position:relative; background:var(--night-2); color:var(--on-night); border-bottom:3px solid var(--oak); overflow:hidden;}
-.mast-art{display:block; width:100%; height:clamp(112px, 29vw, 210px);}
+.masthead{position:relative; background:#234E3F; color:var(--on-night); border-bottom:3px solid var(--brass); overflow:hidden;}
+.mast-art{display:block; width:100%; height:clamp(124px, 33vw, 360px);}
+@media (min-width:1500px){ .mast-art{height:auto;} }
 .masthead-in{max-width:var(--wide-w); margin:0 auto; padding:0 16px 14px; text-align:center;}
 .masthead-title{margin:0; font-family:var(--font-title); font-weight:700; font-size:clamp(1.32rem,4.8vw,2rem); line-height:1.3; letter-spacing:.01em; color:var(--on-night);}
 .masthead-sub{margin:4px 0 0; font-size:.8rem; color:var(--on-night-soft); line-height:1.5; letter-spacing:.01em;}
@@ -482,99 +483,149 @@ body.show-en .ven{display:block;}
 .bl-info{margin:10px 0 0; padding-top:8px; border-top:1px dotted var(--rule); font-size:.82rem; line-height:1.75; color:var(--ink-soft);}
 .bl-info b{color:var(--forest);}
 .bl-info a{font-weight:800;}
+.bl-notice{margin:0 0 10px; padding:10px 12px 8px; border:1px solid var(--rule-soft); border-radius:10px; background:var(--plaster);}
+.bl-notice .bl-verse{margin:0 0 .3em; font-size:.95rem; line-height:1.8;}
+.bl-notice .bl-verse:last-of-type{margin-bottom:.15em;}
+.bl-ref{margin:2px 0 0; font-size:.76rem; font-weight:700; color:var(--brass-ink);}
+.bulb-btn.gold{border-color:var(--brass); background:rgba(184,146,74,.14); color:var(--brass-ink);}
+/* ══ 생명 비전 도표 (영·심·육 / 목양비전 253) ══ */
+.lv-card{scroll-margin-top:64px;}
+.lv-kicker{margin:0 0 2px; font-size:.68rem; font-weight:800; letter-spacing:.1em; color:var(--brass-ink);}
+.lv-card h3{margin:0 0 4px;}
+.lv-sub{margin:0 0 6px; font-size:.82rem; color:var(--ink-soft); line-height:1.6; word-break:keep-all;}
+.lv-sub b{color:var(--forest);}
+.lv-stage{margin:2px 0 6px;}
+.lv-svg{display:block; width:100%; max-width:520px; height:auto; margin:0 auto; -webkit-user-select:none; user-select:none;}
+.lv-g{cursor:pointer; transition:opacity .18s ease;}
+.lv-g:focus{outline:none;}
+.lv-g .lv-halo{opacity:0; transition:opacity .18s ease;}
+.lv-g:hover .lv-halo{opacity:.45;}
+.lv-g:focus-visible .lv-halo{opacity:.8;}
+.lv-g.is-on .lv-halo{opacity:1;}
+.lv-has-sel .lv-g:not(.is-on){opacity:.3;}
+.lv-svg text{font-family:var(--font-title); fill:#1F2421; pointer-events:none; -webkit-user-select:none; user-select:none;}
+.lv-svg .lv-lbl{font-size:26px; font-weight:700;}
+.lv-svg .lv-virtue{font-size:21px; font-weight:700; fill:#FFFDF8;}
+.lv-svg .lv-ring-lbl{font-size:22px; font-weight:700;}
+.lv-svg .lv-ring-sub{font-size:14px; font-weight:700;}
+.lv-svg .lv-core{font-size:15.5px; font-weight:700;}
+.lv-svg .lv-core-sub{font-size:10px; font-weight:700;}
+.lv-svg .lv-life{font-size:12px; font-weight:700; fill:#FFFDF8;}
+.lv-tabs{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; margin:2px 0 8px;}
+@media (min-width:560px){ .lv-tabs{grid-template-columns:repeat(4,minmax(0,1fr));} }
+.lv-tab{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; min-height:48px; padding:5px 6px; border:1px solid var(--rule); border-radius:10px; background:var(--plaster); color:var(--ink); font-family:var(--font-title); font-size:.86rem; font-weight:700; line-height:1.3; cursor:pointer;}
+.lv-tab small{font-family:var(--font-ui); font-size:.68rem; font-weight:800; letter-spacing:.04em; color:var(--brass-ink);}
+.lv-tab:hover{background:var(--forest-tint);}
+.lv-tab[aria-pressed="true"]{border-color:var(--forest); background:var(--forest-tint); box-shadow:inset 0 0 0 1px var(--forest);}
+.lv-sum{margin:0; padding:10px 12px; border:1px solid var(--rule); border-left:4px solid var(--lv-c, var(--brass)); border-radius:0 12px 12px 0; background:var(--plaster-deep);}
+.lv-sum-head{display:flex; align-items:center; flex-wrap:wrap; gap:6px 8px; margin:0 0 6px;}
+.lv-sum-dir{font-family:var(--font-title); font-size:1rem; font-weight:700; color:var(--ink);}
+.lv-sum-virtue{display:inline-flex; align-items:center; min-height:26px; padding:0 10px; border-radius:999px; background:var(--lv-c, var(--forest)); color:#FFFDF8; font-size:.78rem; font-weight:800; letter-spacing:.04em;}
+.lv-sum-items{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 6px; padding:0; list-style:none;}
+.lv-sum-items li{display:inline-flex; align-items:center; min-height:34px; padding:0 12px; border:1px solid var(--rule); border-radius:999px; background:var(--plaster-hi); font-family:var(--font-title); font-size:.92rem; font-weight:700; color:var(--ink);}
+.lv-sum-note{margin:0; font-size:.82rem; color:var(--ink-soft); line-height:1.6; word-break:keep-all;}
 
 </style>
 </head>
 <body class="fs-1">
 
 <header class="masthead">
-  <svg class="mast-art" viewBox="0 0 800 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <svg class="mast-art" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false" xmlns:xlink="http://www.w3.org/1999/xlink">
     <defs>
-      <linearGradient id="mgWall" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#122B1F"/><stop offset=".55" stop-color="#1A3E2E"/><stop offset="1" stop-color="#10261C"/>
+      <linearGradient id="mgSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#B9D5CC"/><stop offset=".5" stop-color="#DCE9DC"/><stop offset=".86" stop-color="#F5EFDF"/><stop offset="1" stop-color="#F1E7CF"/>
       </linearGradient>
-      <radialGradient id="mgHalo" cx="50%" cy="50%" r="50%">
-        <stop offset="0" stop-color="#F0D28E" stop-opacity=".42"/><stop offset="1" stop-color="#F0D28E" stop-opacity="0"/>
+      <radialGradient id="mgSun" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#FFF4D2" stop-opacity=".9"/><stop offset="1" stop-color="#FFF4D2" stop-opacity="0"/>
       </radialGradient>
-      <linearGradient id="mgLight" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#FBF2DA"/><stop offset="1" stop-color="#E2C083"/>
+      <linearGradient id="mgHillFar" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#9FB98F"/><stop offset="1" stop-color="#7D9B7E"/>
       </linearGradient>
-      <linearGradient id="mgFloor" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#0D1F17"/><stop offset="1" stop-color="#07110C"/>
+      <linearGradient id="mgHillNear" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#3F7259"/><stop offset="1" stop-color="#234E3F"/>
       </linearGradient>
+      <linearGradient id="mgScrim" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#234E3F" stop-opacity="0"/><stop offset=".55" stop-color="#234E3F" stop-opacity=".72"/><stop offset="1" stop-color="#234E3F" stop-opacity="1"/>
+      </linearGradient>
+      <linearGradient id="mgWin" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FCEEC6"/><stop offset="1" stop-color="#E3BC76"/>
+      </linearGradient>
+      <g id="mgSheep">
+        <path d="M-12 -14 V-2 M-5 -13 V-1 M6 -13 V-1 M13 -14 V-2" fill="none" stroke="#3A4A40" stroke-width="2.8" stroke-linecap="round"/>
+        <ellipse cx="0" cy="-25" rx="21" ry="13" fill="#FFFDF7"/>
+        <circle cx="-13" cy="-34" r="8.5" fill="#FFFDF7"/>
+        <circle cx="0" cy="-37" r="9.5" fill="#FFFDF7"/>
+        <circle cx="13" cy="-34" r="8.5" fill="#FFFDF7"/>
+        <circle cx="-21" cy="-27" r="6" fill="#FFFDF7"/>
+        <ellipse cx="23" cy="-34" rx="7.5" ry="6.2" fill="#35453B"/>
+        <ellipse cx="28" cy="-31" rx="3.6" ry="2.6" fill="#35453B"/>
+        <circle cx="21" cy="-36" r="1.4" fill="#FFFDF7"/>
+      </g>
     </defs>
-    <rect width="800" height="240" fill="url(#mgWall)"/>
 
-    <!-- 먼 끝의 빛과 은은한 무지개 아크 -->
-    <ellipse cx="400" cy="210" rx="170" ry="130" fill="url(#mgHalo)"/>
-    <g fill="none" stroke-linecap="round">
-      <path d="M312 240 A88 88 0 0 1 488 240" stroke="#B27C86" stroke-width="4" opacity=".34"/>
-      <path d="M324 240 A76 76 0 0 1 476 240" stroke="#C9A86A" stroke-width="4" opacity=".38"/>
-      <path d="M336 240 A64 64 0 0 1 464 240" stroke="#93A87C" stroke-width="4" opacity=".36"/>
-      <path d="M348 240 A52 52 0 0 1 452 240" stroke="#5F9382" stroke-width="4" opacity=".40"/>
-    </g>
+    <!-- 하늘 · 햇살 -->
+    <rect width="1200" height="300" fill="url(#mgSky)"/>
+    <ellipse cx="600" cy="250" rx="430" ry="210" fill="url(#mgSun)"/>
 
-    <!-- 아치형 수도원 창문 (좌우, 빛이 스민다) -->
-    <g fill="url(#mgLight)" stroke="#3F2B19" stroke-width="2.4">
-      <path d="M58 240 V151 A19 19 0 0 1 96 151 V240 Z" opacity=".82"/>
-      <path d="M132 240 V166 A14 14 0 0 1 160 166 V240 Z" opacity=".74"/>
-      <path d="M196 240 V181 A9 9 0 0 1 214 181 V240 Z" opacity=".66"/>
-      <path d="M704 240 V151 A19 19 0 0 1 742 151 V240 Z" opacity=".82"/>
-      <path d="M640 240 V166 A14 14 0 0 1 668 166 V240 Z" opacity=".74"/>
-      <path d="M586 240 V181 A9 9 0 0 1 604 181 V240 Z" opacity=".66"/>
-    </g>
-    <g fill="none" stroke="#3F2B19" stroke-width="1.5" opacity=".7">
-      <path d="M77 138 V240 M58 168 H96 M68 155 A9 9 0 0 1 86 155"/>
-      <path d="M146 156 V240 M132 178 H160"/>
-      <path d="M205 175 V240 M196 190 H214"/>
-      <path d="M723 138 V240 M704 168 H742 M714 155 A9 9 0 0 1 732 155"/>
-      <path d="M654 156 V240 M640 178 H668"/>
-      <path d="M595 175 V240 M586 190 H604"/>
+    <!-- 구름 -->
+    <g fill="#FFFDF6" opacity=".86">
+      <path d="M132 98 q14 -22 40 -16 q18 -24 52 -12 q24 -8 38 10 q22 -2 24 16 z"/>
+      <path d="M902 86 q12 -18 34 -13 q15 -20 44 -10 q20 -7 32 9 q18 -2 20 14 z"/>
+      <path d="M752 54 q9 -13 25 -9 q11 -15 32 -7 q15 -5 23 6 q13 -1 14 10 z" opacity=".7"/>
+      <path d="M318 58 q8 -11 22 -8 q10 -13 28 -6 q13 -4 20 5 q11 -1 12 9 z" opacity=".62"/>
     </g>
 
-    <!-- 방주의 목조 아치 트러스(갈빗대 구조), 먼 곳으로 갈수록 좁아진다 -->
-    <g fill="none" stroke="#5C4028" stroke-linecap="round">
-      <path d="M-70 240 Q-70 100 400 100 Q870 100 870 240" stroke-width="11"/>
-      <path d="M14 240 Q14 124 400 124 Q786 124 786 240" stroke-width="9.4"/>
-      <path d="M84 240 Q84 145 400 145 Q716 145 716 240" stroke-width="7.8"/>
-      <path d="M142 240 Q142 162 400 162 Q658 162 658 240" stroke-width="6.4"/>
-      <path d="M190 240 Q190 176 400 176 Q610 176 610 240" stroke-width="5.2"/>
-      <path d="M230 240 Q230 188 400 188 Q570 188 570 240" stroke-width="4.2"/>
-      <path d="M264 240 Q264 198 400 198 Q536 198 536 240" stroke-width="3.4"/>
-    </g>
-    <g fill="none" stroke="#96734C" stroke-linecap="round" opacity=".45">
-      <path d="M-70 240 Q-70 100 400 100 Q870 100 870 240" stroke-width="1.4"/>
-      <path d="M14 240 Q14 124 400 124 Q786 124 786 240" stroke-width="1.2"/>
-      <path d="M84 240 Q84 145 400 145 Q716 145 716 240" stroke-width="1.1"/>
-      <path d="M142 240 Q142 162 400 162 Q658 162 658 240" stroke-width="1"/>
-      <path d="M190 240 Q190 176 400 176 Q610 176 610 240" stroke-width=".9"/>
-    </g>
-    <!-- 갈빗대를 가로지르는 목조 들보 -->
-    <g fill="none" stroke="#5C4028" stroke-linecap="round" opacity=".92">
-      <path d="M109 148 H691" stroke-width="5"/>
-      <path d="M161 163 H639" stroke-width="4.2"/>
-      <path d="M204 177 H596" stroke-width="3.4"/>
-      <path d="M240 188 H560" stroke-width="2.8"/>
+    <!-- 7색 무지개 아치 (로즈·황동·이끼·세이지·청록·안개하늘·연보라) -->
+    <g fill="none" stroke-width="7.4" stroke-linecap="round" opacity=".95">
+      <path d="M338.0 330 A262.0 262.0 0 0 1 862.0 330" stroke="#A9707C"/>
+      <path d="M346.0 330 A254.0 254.0 0 0 1 854.0 330" stroke="#C9A86A"/>
+      <path d="M354.0 330 A246.0 246.0 0 0 1 846.0 330" stroke="#B4A55E"/>
+      <path d="M362.0 330 A238.0 238.0 0 0 1 838.0 330" stroke="#8FA97B"/>
+      <path d="M370.0 330 A230.0 230.0 0 0 1 830.0 330" stroke="#5F9382"/>
+      <path d="M378.0 330 A222.0 222.0 0 0 1 822.0 330" stroke="#7C97A0"/>
+      <path d="M386.0 330 A214.0 214.0 0 0 1 814.0 330" stroke="#9486A8"/>
     </g>
 
-    <!-- 먼 끝의 아치 창문 (무지개 아크가 감싸고 있다) -->
-    <path d="M378 240 V220 A22 22 0 0 1 422 220 V240 Z" fill="url(#mgLight)" stroke="#3F2B19" stroke-width="3"/>
-    <g fill="none" stroke="#3F2B19" stroke-width="1.6" opacity=".75">
-      <path d="M400 198 V240 M379 220 H421 M389 210 A12 12 0 0 1 411 210"/>
+    <!-- 먼 언덕 -->
+    <path d="M0 232 C 140 206 280 204 400 214 C 520 224 640 222 760 210 C 880 198 1020 202 1200 218 L1200 300 L0 300 Z" fill="url(#mgHillFar)"/>
+
+    <!-- 가까운 푸른 초장 -->
+    <path d="M0 262 C 160 246 320 240 460 248 C 560 254 700 250 820 244 C 960 238 1080 244 1200 250 L1200 300 L0 300 Z" fill="url(#mgHillNear)"/>
+
+    <!-- 언덕 위 양 떼 -->
+    <use href="#mgSheep" xlink:href="#mgSheep" transform="translate(172 252)"/>
+    <use href="#mgSheep" xlink:href="#mgSheep" transform="translate(240 248) scale(-0.85 0.85)"/>
+    <use href="#mgSheep" xlink:href="#mgSheep" transform="translate(330 246) scale(1.12)"/>
+    <use href="#mgSheep" xlink:href="#mgSheep" transform="translate(404 244) scale(-0.82 0.82)"/>
+    <use href="#mgSheep" xlink:href="#mgSheep" transform="translate(880 244) scale(0.92)"/>
+    <use href="#mgSheep" xlink:href="#mgSheep" transform="translate(962 245) scale(-1 1)"/>
+
+    <!-- 산 위의 무지개교회 예배당 -->
+    <g>
+      <path d="M548 206 L600 184 L652 206 Z" fill="#1E4435"/>
+      <rect x="556" y="206" width="88" height="47" fill="#173A2E"/>
+      <rect x="591" y="176" width="18" height="77" fill="#173A2E"/>
+      <path d="M586 176 L600 150 L614 176 Z" fill="#1E4435"/>
+      <path d="M600 130 V152 M592 138 H608" fill="none" stroke="#D9B36A" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M600 184 a5 5 0 0 1 5 5 v10 h-10 v-10 a5 5 0 0 1 5 -5 z" fill="url(#mgWin)"/>
+      <path d="M572 234 v-10 a6 6 0 0 1 12 0 v10 z" fill="url(#mgWin)"/>
+      <path d="M620 234 v-10 a6 6 0 0 1 12 0 v10 z" fill="url(#mgWin)"/>
+      <path d="M595 253 v-12 a5 5 0 0 1 10 0 v12 z" fill="#E8C47C"/>
     </g>
 
-    <!-- 바닥 -->
-    <rect x="0" y="233" width="800" height="7" fill="url(#mgFloor)"/>
-    <g stroke="#2A4535" stroke-width=".8" opacity=".5">
-      <path d="M0 237 H800"/>
-      <path d="M400 233 L300 240 M400 233 L360 240 M400 233 L440 240 M400 233 L500 240"/>
+    <!-- 좌우 관목 -->
+    <g fill="#1D4636">
+      <circle cx="46" cy="254" r="17"/><circle cx="76" cy="260" r="13"/><circle cx="22" cy="262" r="11"/>
+      <circle cx="1152" cy="252" r="16"/><circle cx="1124" cy="260" r="12"/><circle cx="1180" cy="258" r="12"/>
     </g>
+
+    <!-- 아래 숲록 그라데이션: 제목 영역(#234E3F)으로 자연스럽게 이어진다 -->
+    <rect x="0" y="252" width="1200" height="48" fill="url(#mgScrim)"/>
   </svg>
   <div class="masthead-in">
     <h1 class="masthead-title">무지개교회 · DTS 성경과 찬송</h1>
-    <p class="masthead-sub">무지개교회 · 노아의 방주 · 숲속 수도원 — 개역한글·KJV 성경과 찬송·악보</p>
+    <p class="masthead-sub">무지개교회 · 무지개 언약과 푸른 초장 — 개역한글·KJV 성경과 찬송·악보</p>
     <p class="masthead-motto">“인생의 방황은 하나님을 만나면 끝나고, 신앙의 방황은 좋은교회를 만나면 끝납니다.”</p>
-    <div class="mast-arch"><svg class="rbarch" viewBox="0 0 220 60" width="220" height="60" aria-hidden="true" focusable="false" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M10.0 56 A100.0 34.0 0 0 1 210.0 56" stroke="#A9707C"/><path d="M14.6 56 A95.4 30.9 0 0 1 205.4 56" stroke="#C9A86A"/><path d="M19.2 56 A90.8 27.8 0 0 1 200.8 56" stroke="#B4A55E"/><path d="M23.8 56 A86.2 24.7 0 0 1 196.2 56" stroke="#8FA97B"/><path d="M28.4 56 A81.6 21.6 0 0 1 191.6 56" stroke="#5F9382"/><path d="M33.0 56 A77.0 18.5 0 0 1 187.0 56" stroke="#7C97A0"/><path d="M37.6 56 A72.4 15.4 0 0 1 182.4 56" stroke="#9486A8"/></svg></div>
     <div class="instwrap"><button type="button" class="instbtn" id="installBtn" aria-haspopup="dialog"><span aria-hidden="true">📱</span> 홈 화면에 앱 설치</button></div>
   </div>
 </header>
@@ -614,6 +665,7 @@ body.show-en .ven{display:block;}
       <div class="bulb-acts">
         <button type="button" class="bulb-btn primary" data-go="눅2:25">📖 누가복음 2:25–26 성경으로 가기</button>
         <button type="button" class="bulb-btn" data-worshipgo="bulletin">📜 주보 · 공과나눔 · 기도제목 보기</button>
+        <button type="button" class="bulb-btn gold" data-worshipgo="lifeVision">🌱 생명 비전 도표 · 목양비전 253 보기</button>
       </div>
       <p class="bulb-motto">“진리의 색깔을 가르쳐서 세계적인 리더로 키워주는 교회”</p>
       <div class="rbline" aria-hidden="true"></div>
@@ -1057,6 +1109,106 @@ body.show-en .ven{display:block;}
         <p class="bl-motto">“진리의 색깔을 가르쳐서 세계적인 리더로 키워주는 교회”</p>
       </header>
 
+      <article class="bl-card lv-card" id="lifeVision" aria-labelledby="lvTitle">
+        <p class="lv-kicker">무지개교회 비전 · 목양비전 253 세계정복</p>
+        <h3 id="lvTitle">🌱 무지개교회 생명 비전 도표</h3>
+        <p class="lv-sub">가운데 <b>생명</b>을 중심으로 <b>靈(영) · 心(심) · 肉(육)</b>이 하나 되어 교회(종교) · 가정 · 개인 · 사회 네 영역으로 뻗어 갑니다.</p>
+        <div class="lv-stage" id="lifeVisionDiagram">
+<svg class="lv-svg" viewBox="0 0 660 680" role="img" aria-labelledby="lvSvgTitle lvSvgDesc">
+        <title id="lvSvgTitle">무지개교회 생명 비전 도표 · 목양비전 253 세계정복</title>
+        <desc id="lvSvgDesc">가운데 생명(靈·心·肉)을 중심으로 교회(종교)·소망(예배·말씀·기도·전도), 가정·사랑(부모·부부·자녀·형제), 개인·존중(성격·환경·능력·종교), 사회·믿음(직장·결혼·대인·물질) 네 영역이 펼쳐진 도표. 각 영역을 누르면 아래에 자세히 보입니다.</desc>
+      <circle cx="214" cy="224" r="82" fill="#F3EDDF" stroke="#E3D8C1" stroke-width="1.6"/>
+      <circle cx="446" cy="224" r="82" fill="#F3EDDF" stroke="#E3D8C1" stroke-width="1.6"/>
+      <circle cx="446" cy="456" r="82" fill="#F3EDDF" stroke="#E3D8C1" stroke-width="1.6"/>
+      <circle cx="214" cy="456" r="82" fill="#F3EDDF" stroke="#E3D8C1" stroke-width="1.6"/>
+      <g class="lv-g" data-lv="church" role="button" tabindex="0" aria-label="교회·종교 · 소망 — 예배, 말씀, 기도, 전도">
+        <path d="M330 124 L224 124 A106 106 0 0 1 330 18 Z" fill="#F1F2DB" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M330 124 L330 18 A106 106 0 0 1 436 124 Z" fill="#E7EAC8" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M330 124 L330 230 A106 106 0 0 1 224 124 Z" fill="#E7EAC8" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M330 124 L436 124 A106 106 0 0 1 330 230 Z" fill="#F1F2DB" stroke="#FFFDF8" stroke-width="3"/>
+        <circle class="lv-ring" cx="330" cy="124" r="106" fill="none" stroke="#8E8B45" stroke-width="2.6"/>
+        <circle class="lv-halo" cx="330" cy="124" r="109" fill="none" stroke="#8E8B45" stroke-width="4.5"/>
+        <circle cx="330" cy="124" r="28" fill="#6A6C2B"/>
+        <text class="lv-virtue" x="330" y="131" text-anchor="middle">소망</text>
+        <text class="lv-lbl" x="286" y="82" text-anchor="middle">예배</text>
+        <text class="lv-lbl" x="374" y="82" text-anchor="middle">말씀</text>
+        <text class="lv-lbl" x="286" y="179" text-anchor="middle">기도</text>
+        <text class="lv-lbl" x="374" y="179" text-anchor="middle">전도</text>
+      </g>
+      <g class="lv-g" data-lv="family" role="button" tabindex="0" aria-label="가정 · 사랑 — 부모, 부부, 자녀, 형제">
+        <path d="M546 340 L440 340 A106 106 0 0 1 546 234 Z" fill="#F6E8EB" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M546 340 L546 234 A106 106 0 0 1 652 340 Z" fill="#EEDAE1" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M546 340 L546 446 A106 106 0 0 1 440 340 Z" fill="#EEDAE1" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M546 340 L652 340 A106 106 0 0 1 546 446 Z" fill="#F6E8EB" stroke="#FFFDF8" stroke-width="3"/>
+        <circle class="lv-ring" cx="546" cy="340" r="106" fill="none" stroke="#A27484" stroke-width="2.6"/>
+        <circle class="lv-halo" cx="546" cy="340" r="109" fill="none" stroke="#A27484" stroke-width="4.5"/>
+        <circle cx="546" cy="340" r="28" fill="#7C4B5B"/>
+        <text class="lv-virtue" x="546" y="347" text-anchor="middle">사랑</text>
+        <text class="lv-lbl" x="502" y="298" text-anchor="middle">부모</text>
+        <text class="lv-lbl" x="590" y="298" text-anchor="middle">부부</text>
+        <text class="lv-lbl" x="502" y="395" text-anchor="middle">자녀</text>
+        <text class="lv-lbl" x="590" y="395" text-anchor="middle">형제</text>
+      </g>
+      <g class="lv-g" data-lv="self" role="button" tabindex="0" aria-label="개인 · 존중 — 성격, 환경, 능력, 종교">
+        <path d="M330 556 L224 556 A106 106 0 0 1 330 450 Z" fill="#DFEBE0" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M330 556 L330 450 A106 106 0 0 1 436 556 Z" fill="#D1E3D5" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M330 556 L330 662 A106 106 0 0 1 224 556 Z" fill="#D1E3D5" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M330 556 L436 556 A106 106 0 0 1 330 662 Z" fill="#DFEBE0" stroke="#FFFDF8" stroke-width="3"/>
+        <circle class="lv-ring" cx="330" cy="556" r="106" fill="none" stroke="#4E7862" stroke-width="2.6"/>
+        <circle class="lv-halo" cx="330" cy="556" r="109" fill="none" stroke="#4E7862" stroke-width="4.5"/>
+        <circle cx="330" cy="556" r="28" fill="#234E3F"/>
+        <text class="lv-virtue" x="330" y="563" text-anchor="middle">존중</text>
+        <text class="lv-lbl" x="286" y="514" text-anchor="middle">성격</text>
+        <text class="lv-lbl" x="374" y="514" text-anchor="middle">환경</text>
+        <text class="lv-lbl" x="286" y="611" text-anchor="middle">능력</text>
+        <text class="lv-lbl" x="374" y="611" text-anchor="middle">종교</text>
+      </g>
+      <g class="lv-g" data-lv="society" role="button" tabindex="0" aria-label="사회 · 믿음 — 직장, 결혼, 대인, 물질">
+        <path d="M114 340 L8 340 A106 106 0 0 1 114 234 Z" fill="#F6E9D3" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M114 340 L114 234 A106 106 0 0 1 220 340 Z" fill="#EFDEC0" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M114 340 L114 446 A106 106 0 0 1 8 340 Z" fill="#EFDEC0" stroke="#FFFDF8" stroke-width="3"/>
+        <path d="M114 340 L220 340 A106 106 0 0 1 114 446 Z" fill="#F6E9D3" stroke="#FFFDF8" stroke-width="3"/>
+        <circle class="lv-ring" cx="114" cy="340" r="106" fill="none" stroke="#B8864B" stroke-width="2.6"/>
+        <circle class="lv-halo" cx="114" cy="340" r="109" fill="none" stroke="#B8864B" stroke-width="4.5"/>
+        <circle cx="114" cy="340" r="28" fill="#8F6530"/>
+        <text class="lv-virtue" x="114" y="347" text-anchor="middle">믿음</text>
+        <text class="lv-lbl" x="70" y="298" text-anchor="middle">직장</text>
+        <text class="lv-lbl" x="158" y="298" text-anchor="middle">결혼</text>
+        <text class="lv-lbl" x="70" y="395" text-anchor="middle">대인</text>
+        <text class="lv-lbl" x="158" y="395" text-anchor="middle">물질</text>
+      </g>
+      <circle cx="330" cy="340" r="122" fill="#FFFDF8" stroke="#CFC2A8" stroke-width="2.4"/>
+      <text class="lv-ring-lbl" x="330" y="248" text-anchor="middle">교회</text>
+      <text class="lv-ring-sub" x="330" y="268" text-anchor="middle">(종교)</text>
+      <text class="lv-ring-lbl" x="422" y="348" text-anchor="middle">가정</text>
+      <text class="lv-ring-lbl" x="330" y="441" text-anchor="middle">개인</text>
+      <text class="lv-ring-lbl" x="238" y="348" text-anchor="middle">사회</text>
+      <circle cx="330" cy="340" r="64" fill="#F6EAD2"/>
+      <path d="M330 340 L266 340 A64 64 0 0 1 330 276 Z" fill="#F1E3C6"/>
+      <path d="M330 340 L394 340 A64 64 0 0 1 330 404 Z" fill="#F1E3C6"/>
+      <path d="M330 276 V404 M266 340 H394" fill="none" stroke="#FFFDF8" stroke-width="3"/>
+      <circle cx="330" cy="340" r="64" fill="none" stroke="#B8864B" stroke-width="2.6"/>
+      <text class="lv-core" x="330" y="301" text-anchor="middle">靈<tspan class="lv-core-sub" dy="2">(영)</tspan></text>
+      <text class="lv-core" x="290" y="347" text-anchor="middle">心<tspan class="lv-core-sub" dy="2">(심)</tspan></text>
+      <text class="lv-core" x="370" y="347" text-anchor="middle">肉<tspan class="lv-core-sub" dy="2">(육)</tspan></text>
+      <circle cx="330" cy="340" r="18" fill="#234E3F" stroke="#FFFDF8" stroke-width="2.6"/>
+      <text class="lv-life" x="330" y="344.5" text-anchor="middle">생명</text>
+      </svg>
+        </div>
+        <div class="lv-tabs" id="lifeVisionTabs" role="group" aria-label="생명 비전 영역 고르기">
+        <button type="button" class="lv-tab" data-lv="church" aria-pressed="false">교회·종교<small>소망</small></button>
+        <button type="button" class="lv-tab" data-lv="family" aria-pressed="false">가정<small>사랑</small></button>
+        <button type="button" class="lv-tab" data-lv="self" aria-pressed="false">개인<small>존중</small></button>
+        <button type="button" class="lv-tab" data-lv="society" aria-pressed="false">사회<small>믿음</small></button>
+        </div>
+        <div class="lv-sum" id="lvSummary" aria-live="polite">
+          <p class="lv-sum-head"><span class="lv-sum-dir">가운데 · 생명</span><span class="lv-sum-virtue" style="--lv-c:#234E3F">靈(영) · 心(심) · 肉(육)</span></p>
+          <ul class="lv-sum-items"><li>교회·종교 — 소망</li><li>가정 — 사랑</li><li>개인 — 존중</li><li>사회 — 믿음</li></ul>
+          <p class="lv-sum-note">가운데 ‘생명’을 중심으로 靈(영)·心(심)·肉(육)이 하나 되어 교회·가정·개인·사회 네 영역으로 뻗어 가는 비전입니다. 위 도표의 영역이나 아래 버튼을 누르면 그 영역의 네 가지를 크게 보여 드립니다.</p>
+        </div>
+      </article>
+
+
       <article class="bl-card" aria-labelledby="blWordTitle">
         <h3 id="blWordTitle">📖 이번 주 말씀 · 공과나눔</h3>
         <p class="bl-verse"><span class="vnum-in">25</span>예루살렘에 시므온이라 하는 사람이 있으니 이 사람이 의롭고 경건하여 이스라엘의 위로를 기다리는 자라 성령이 그 위에 계시더라</p>
@@ -1093,6 +1245,15 @@ body.show-en .ven{display:block;}
 
       <article class="bl-card" aria-labelledby="blNewsTitle">
         <h3 id="blNewsTitle">📢 교회 소식 · 예배 안내</h3>
+        <p class="bl-sub">① 교회 소식 · 마태복음 24:36–39</p>
+        <div class="bl-notice">
+        <p class="bl-verse"><span class="vnum-in">36</span>그러나 그 날과 그 때는 아무도 모르나니 하늘의 천사들도, 아들도 모르고 오직 아버지만 아시느니라</p>
+        <p class="bl-verse"><span class="vnum-in">37</span>노아의 때와 같이 인자의 임함도 그러하리라</p>
+        <p class="bl-verse"><span class="vnum-in">38</span>홍수 전에 노아가 방주에 들어가던 날까지 사람들이 먹고 마시고 장가 들고 시집 가고 있으면서</p>
+        <p class="bl-verse"><span class="vnum-in">39</span>홍수가 나서 저희를 다 멸하기까지 깨닫지 못하였으니 인자의 임함도 이와 같으리라</p>
+        <p class="bl-ref">마태복음 24:36–39 (개역한글)</p>
+        </div>
+        <p class="bl-sub">② 주보 소식</p>
         <p class="bl-news"><b>크리스마스 전야제</b> — 이번 주일(12월 27일) 오후 2시 찬양예배 때 각 기관에서 드립니다.</p>
         <p class="bl-sub">예배 시간표</p>
         <dl class="bl-sched">
@@ -1358,7 +1519,7 @@ body.show-en .ven{display:block;}
     <p class="foot-desc">찬송은 퍼블릭 도메인 전통 찬송 9곡(이번 주 찬송 173장 포함)이며, 악보는 The Open Hymnal Project(openhymnal.org)와 Mobile Hymns(mobilehymns.org), Small Church Music(smallchurchmusic.com)이 퍼블릭 도메인으로 공개한 악보입니다. 찰리 커크 말씀 공부 16편은 유튜브 원 영상으로 연결되는 링크와 공부 안내만 담았습니다.</p>
     <p class="foot-desc"><b>저작권 보호를 위해 넣지 않은 것</b> — 개역개정(대한성서공회) 본문과 소제목, 새찬송가 79장(How Great Thou Art, Stuart Hine d. 1989), 현대 찬양 3곡(선한 능력으로 · 야곱의 축복 · 나의 가는 길)의 가사·악보, 사도신경 새번역(2007).</p>
     <button type="button" class="instbtn ghost" id="installBtn2" aria-haspopup="dialog"><span aria-hidden="true">📱</span> 홈 화면에 앱 설치</button>
-    <p class="foot-note">무지개교회 성도들의 개인 묵상·예배용 · 한 번 열면 인터넷 없이도 열립니다 · v1.1 · 2026-12-26</p>
+    <p class="foot-note">무지개교회 성도들의 개인 묵상·예배용 · 한 번 열면 인터넷 없이도 열립니다 · v1.2 · 2026-12-26</p>
   </footer>
 </main>
 
@@ -2225,6 +2386,35 @@ function toggleBulletinPray(id){
   syncBulletinPray();
 }
 
+/* ── 무지개교회 생명 비전 도표 (영·심·육 → 교회·가정·개인·사회) ── */
+var LV = {
+  'church': { dir:'교회·종교', virtue:'소망', items:['예배','말씀','기도','전도'], c:'#6A6C2B', note:'예배 · 말씀 · 기도 · 전도로 소망을 키우는 교회' },
+  'family': { dir:'가정', virtue:'사랑', items:['부모','부부','자녀','형제'], c:'#7C4B5B', note:'부모 · 부부 · 자녀 · 형제가 사랑으로 하나 되는 가정' },
+  'self': { dir:'개인', virtue:'존중', items:['성격','환경','능력','종교'], c:'#234E3F', note:'성격 · 환경 · 능력 · 종교까지 존중받는 개인' },
+  'society': { dir:'사회', virtue:'믿음', items:['직장','결혼','대인','물질'], c:'#8F6530', note:'직장 · 결혼 · 대인 · 물질 가운데 믿음으로 살아가는 사회' }
+};
+var lvActive = '';
+var LV_DEFAULT = '<p class="lv-sum-head"><span class="lv-sum-dir">가운데 · 생명</span><span class="lv-sum-virtue" style="--lv-c:#234E3F">靈(영) · 心(심) · 肉(육)</span></p>'
+  + '<ul class="lv-sum-items"><li>교회·종교 — 소망</li><li>가정 — 사랑</li><li>개인 — 존중</li><li>사회 — 믿음</li></ul>'
+  + '<p class="lv-sum-note">가운데 ‘생명’을 중심으로 靈(영)·心(심)·肉(육)이 하나 되어 교회·가정·개인·사회 네 영역으로 뻗어 가는 비전입니다. 위 도표의 영역이나 아래 버튼을 누르면 그 영역의 네 가지를 크게 보여 드립니다.</p>';
+function renderVision(){
+  var box = $('#lvSummary'), stage = $('#lifeVisionDiagram');
+  if(!box || !stage) return;
+  $$('#lifeVisionDiagram .lv-g').forEach(function(g){ g.classList.toggle('is-on', g.getAttribute('data-lv') === lvActive); });
+  stage.classList.toggle('lv-has-sel', !!lvActive);
+  $$('#lifeVisionTabs .lv-tab').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lv') === lvActive)); });
+  if(!lvActive){ box.innerHTML = LV_DEFAULT; box.style.removeProperty('--lv-c'); return; }
+  var d = LV[lvActive]; if(!d) return;
+  box.style.setProperty('--lv-c', d.c);
+  box.innerHTML = '<p class="lv-sum-head"><span class="lv-sum-dir">' + esc(d.dir) + '</span><span class="lv-sum-virtue">' + esc(d.virtue) + '</span></p>'
+    + '<ul class="lv-sum-items">' + d.items.map(function(it){ return '<li>' + esc(it) + '</li>'; }).join('') + '</ul>'
+    + '<p class="lv-sum-note">' + esc(d.note) + '</p>';
+}
+function selectVision(key){
+  lvActive = (lvActive === key) ? '' : key;
+  renderVision();
+}
+
 /* ── 이벤트 ──────────────────────────── */
 function wire(){
   $$('.tab').forEach(function(b){
@@ -2407,7 +2597,7 @@ function wire(){
     var b;
     if((b = e.target.closest('[data-worshipgo]'))){
       showTab('worship', true);
-      var bu = document.getElementById('bulletin');
+      var bu = document.getElementById(b.getAttribute('data-worshipgo')) || document.getElementById('bulletin');
       if(bu) setTimeout(function(){ bu.scrollIntoView({ block: 'start' }); }, 20);
       return;
     }
@@ -2416,6 +2606,7 @@ function wire(){
   var bsec = $('#bulletin');
   if(bsec) bsec.addEventListener('click', function(e){
     var b;
+    if((b = e.target.closest('[data-lv]'))){ selectVision(b.getAttribute('data-lv')); return; }
     if((b = e.target.closest('[data-bpray]'))){ toggleBulletinPray(b.getAttribute('data-bpray')); return; }
     if((b = e.target.closest('[data-hymnshow]'))){
       var hid = b.getAttribute('data-hymnshow');
@@ -2426,6 +2617,11 @@ function wire(){
       return;
     }
     if((b = e.target.closest('[data-go]'))){ jumpToRef(b.getAttribute('data-go')); return; }
+  });
+  if(bsec) bsec.addEventListener('keydown', function(e){
+    if(e.key !== 'Enter' && e.key !== ' ') return;
+    var g = e.target.closest && e.target.closest('.lv-g[data-lv]');
+    if(g){ e.preventDefault(); selectVision(g.getAttribute('data-lv')); }
   });
 
   window.addEventListener('pagehide', function(){ try{ TTS.stop(); }catch(e){} });
@@ -2444,6 +2640,7 @@ buildMission();
 buildReadSheet();
 renderWorship();
 syncBulletinPray();
+renderVision();
 wire();
 showSub('kirk');
 
