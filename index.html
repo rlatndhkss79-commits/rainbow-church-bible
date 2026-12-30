@@ -590,6 +590,54 @@ body.show-en .ven{display:block;}
 .recsec-note{margin:-2px 0 8px; font-size:.8rem; color:var(--muted); line-height:1.55; word-break:keep-all;}
 @media (max-width:360px){ .recbtn{font-size:.82rem; padding:0 8px;} }
 
+/* ══ v1.5.0: 초간편 성경 찾기 (원탭 버튼 · 찾기 시트 · 본문 단어 검색) ══ */
+.findbar{margin:0 0 8px;}
+.findopen{display:flex; align-items:center; gap:9px; width:100%; min-height:56px; padding:0 14px 0 16px; border:1px solid var(--forest); border-radius:14px; background:var(--forest); color:var(--plaster-hi); box-shadow:var(--shadow); cursor:pointer; text-align:left;}
+.findopen:hover{background:var(--forest-2);}
+.findopen:active{transform:translateY(1px);}
+.findopen-ic{flex:0 0 auto; font-size:1.15rem; line-height:1;}
+.findopen-t{flex:0 0 auto; font-family:var(--font-title); font-size:1.05rem; font-weight:700; letter-spacing:-.01em; white-space:nowrap;}
+.findopen-now{flex:0 1 auto; min-width:0; margin-left:auto; padding:4px 11px; border-radius:999px; border:1px solid rgba(211,178,116,.6); background:rgba(255,255,255,.13); color:#F6E8C8; font-family:var(--font-title); font-size:.84rem; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.findopen-chev{flex:0 0 auto; color:#D3B274; font-size:1.25rem; line-height:1;}
+@media (prefers-color-scheme: dark){ .findopen-now{color:var(--ink); background:rgba(0,0,0,.22); border-color:var(--brass);} }
+.finder-sheet{max-height:88vh; max-height:88dvh;}
+.fsearchrow{display:flex; gap:8px; margin:0 0 10px;}
+#finderQ{flex:1 1 auto; min-width:0; min-height:50px; padding:0 13px; border:1.5px solid var(--forest); border-radius:12px; background:var(--plaster-hi); color:var(--ink); font:inherit; font-size:1rem; appearance:none; -webkit-appearance:none;}
+#finderQ::placeholder{color:var(--muted); font-size:.88rem;}
+#finderQClear{min-height:50px;}
+.finder-res{margin:0 0 12px;}
+.fgroup{margin:0 0 12px;}
+.fgroup-h{margin:0 0 6px; font-size:.8rem; font-weight:800; color:var(--brass-ink); letter-spacing:.02em; word-break:keep-all;}
+.fgroup-h b{color:var(--forest); font-family:var(--font-title); font-size:.9rem;}
+.fres-list, .flist{display:flex; flex-direction:column; gap:6px;}
+.fgo{display:flex; align-items:center; gap:8px; width:100%; min-height:54px; padding:8px 12px; border:1px solid var(--forest); border-radius:12px; background:var(--forest-tint); color:var(--ink); text-align:left; cursor:pointer;}
+.fgo:hover{border-color:var(--brass);}
+.fgo:active{transform:translateY(1px);}
+.fgo-ch{font-family:var(--font-title); font-size:1.04rem; font-weight:700; color:var(--forest);}
+.fgo-sub{margin-left:auto; font-size:.78rem; font-weight:700; color:var(--brass-ink); white-space:nowrap;}
+.fres{display:flex; flex-direction:column; gap:2px; width:100%; min-height:52px; padding:8px 10px; border:1px solid var(--rule); border-radius:10px; background:var(--plaster-hi); color:var(--ink); text-align:left; cursor:pointer;}
+.fres:hover{background:var(--forest-tint);}
+.fref{font-family:var(--font-title); font-weight:700; color:var(--forest); font-size:.9rem;}
+.ftext{font-family:var(--font-title); font-size:.95rem; line-height:1.6; word-break:keep-all; overflow-wrap:anywhere;}
+.finder-empty{margin:4px 0 10px; padding:10px 12px; border:1px dashed var(--rule); border-radius:10px; font-size:.86rem; color:var(--ink-soft); line-height:1.65; word-break:keep-all;}
+.finder-sec{margin:0 0 12px;}
+.finder-h{margin:0 0 7px; font-family:var(--font-title); font-size:.98rem; font-weight:700; color:var(--forest);}
+.fchips{display:flex; flex-wrap:wrap; gap:6px;}
+.fchip{min-height:44px; padding:0 13px; border:1px solid var(--brass-soft); border-radius:999px; background:var(--plaster-hi); color:var(--brass-ink); font-family:var(--font-title); font-size:.86rem; font-weight:700; cursor:pointer; white-space:nowrap;}
+.fchip:hover{border-color:var(--forest); background:var(--forest-tint);}
+.ftabs{display:flex; gap:6px; margin:0 0 8px; padding:3px; border:1px solid var(--rule); border-radius:12px; background:var(--plaster-deep);}
+.ftab{flex:1 1 0; min-height:44px; border:0; border-radius:9px; background:transparent; color:var(--ink-soft); font-family:var(--font-title); font-size:.94rem; font-weight:700; cursor:pointer;}
+.ftab[aria-selected="true"]{background:var(--forest); color:var(--plaster-hi); box-shadow:0 2px 8px -4px rgba(10,20,14,.5);}
+.ftab .fcount{font-family:var(--font-ui); font-size:.72rem; font-weight:800; opacity:.8; margin-left:2px;}
+.fbooks{display:flex; flex-direction:column; gap:10px;}
+.fbook{padding:10px 12px; border:1px solid var(--rule); border-radius:12px; background:var(--plaster-hi);}
+.fbook-h{margin:0 0 7px; font-family:var(--font-title); font-size:.96rem; font-weight:700; color:var(--forest);}
+.fbook-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(104px, 1fr)); gap:7px;}
+.fch{min-height:52px; padding:0 8px; border:1px solid var(--rule); border-radius:11px; background:var(--plaster); color:var(--ink); font-family:var(--font-title); font-size:.96rem; font-weight:700; cursor:pointer; white-space:nowrap;}
+.fch:hover{border-color:var(--forest); background:var(--forest-tint);}
+.fch.cur{border-color:var(--brass); background:rgba(184,146,74,.16); color:var(--brass-ink);}
+.finder-scope{margin:6px 0 0; text-align:center; font-size:.74rem; color:var(--muted); opacity:.85; letter-spacing:.02em;}
+
 </style>
 </head>
 <body class="fs-1">
@@ -723,6 +771,14 @@ body.show-en .ven{display:block;}
 
 <main class="wrap" id="main">
   <section class="panel" id="panel-bible" role="tabpanel" aria-labelledby="tab-bible" hidden>
+    <div class="findbar">
+      <button type="button" class="findopen" id="finderOpen" aria-haspopup="dialog" aria-controls="finderSheet">
+        <span class="findopen-ic" aria-hidden="true">🔍</span>
+        <span class="findopen-t">성경 찾기</span>
+        <span class="findopen-now" id="finderNow">창세기 1장</span>
+        <span class="findopen-chev" aria-hidden="true">›</span>
+      </button>
+    </div>
     <div class="recbar" id="recBar" role="region" aria-label="성경 읽기 녹음">
       <div class="recbar-top">
         <span class="recdot" aria-hidden="true"></span>
@@ -1624,9 +1680,49 @@ body.show-en .ven{display:block;}
     <p class="foot-desc">찬송은 퍼블릭 도메인 전통 찬송 9곡이며, 악보는 The Open Hymnal Project(openhymnal.org)와 Mobile Hymns(mobilehymns.org), Small Church Music(smallchurchmusic.com)이 퍼블릭 도메인으로 공개한 악보입니다. 찰리 커크 말씀 공부 16편은 유튜브 원 영상으로 연결되는 링크와 공부 안내만 담았습니다.</p>
     <p class="foot-desc"><b>저작권 보호를 위해 넣지 않은 것</b> — 개역개정(대한성서공회) 본문과 소제목, 새찬송가 79장(How Great Thou Art, Stuart Hine d. 1989), 현대 찬양 3곡(선한 능력으로 · 야곱의 축복 · 나의 가는 길)의 가사·악보, 사도신경 새번역(2007).</p>
     <button type="button" class="instbtn ghost" id="installBtn2" aria-haspopup="dialog"><span aria-hidden="true">📱</span> 홈 화면에 앱 설치</button>
-    <p class="foot-note">무지개교회 성도들의 개인 묵상·예배용 · 한 번 열면 인터넷 없이도 열립니다 · v1.4.1 · 2026-12-30</p>
+    <p class="foot-note">무지개교회 성도들의 개인 묵상·예배용 · 한 번 열면 인터넷 없이도 열립니다 · v1.5.0 · 2026-12-30</p>
   </footer>
 </main>
+
+<div class="sheetback" id="finderSheet" hidden>
+  <div class="sheet finder-sheet" role="dialog" aria-modal="true" aria-labelledby="finderTitle">
+    <div class="sheet-head">
+      <div>
+        <p class="sheet-kicker">초간편 성경 찾기</p>
+        <h2 class="sheet-title" id="finderTitle">🔍 성경 찾기</h2>
+      </div>
+      <button type="button" class="sheet-close" id="finderClose" aria-label="성경 찾기 닫기">✕</button>
+    </div>
+    <div class="fsearchrow">
+      <label class="sr-only" for="finderQ">성경 찾기 검색</label>
+      <input id="finderQ" type="search" inputmode="search" autocomplete="off" placeholder="책·장·초성 또는 본문 단어 (예: 시편 23, ㅅㅍ, 목자)">
+      <button type="button" id="finderQClear" class="ghost" hidden>지우기</button>
+    </div>
+    <div id="finderRes" class="finder-res" aria-live="polite" hidden></div>
+    <section class="finder-sec" aria-labelledby="finderQuickTitle">
+      <h3 class="finder-h" id="finderQuickTitle">✨ 자주 찾는 말씀</h3>
+      <div class="fchips" id="finderQuick" role="group" aria-label="자주 찾는 말씀">
+        <button type="button" class="fchip" data-fgo="시23">시편 23편</button>
+        <button type="button" class="fchip" data-fgo="대하1">역대하 1장</button>
+        <button type="button" class="fchip" data-fgo="시121">시편 121편</button>
+        <button type="button" class="fchip" data-fgo="요3">요한복음 3장</button>
+        <button type="button" class="fchip" data-fgo="롬8">로마서 8장</button>
+        <button type="button" class="fchip" data-fgo="고전13">고린도전서 13장</button>
+        <button type="button" class="fchip" data-fgo="빌4">빌립보서 4장</button>
+        <button type="button" class="fchip" data-fgo="창1">창세기 1장</button>
+      </div>
+    </section>
+    <section class="finder-sec" aria-labelledby="finderBookTitle">
+      <h3 class="finder-h" id="finderBookTitle">📚 책별로 찾기</h3>
+      <div class="ftabs" role="tablist" aria-label="구약과 신약">
+        <button type="button" class="ftab" role="tab" id="ftab-ot" data-testament="ot" aria-selected="true">구약<span class="fcount">15</span></button>
+        <button type="button" class="ftab" role="tab" id="ftab-nt" data-testament="nt" aria-selected="false">신약<span class="fcount">23</span></button>
+      </div>
+      <div class="fbooks" id="finderBooks"></div>
+    </section>
+    <p class="finder-scope" id="finderScope">현재 핵심 38장 수록</p>
+  </div>
+</div>
 
 <div class="sheetback" id="readSheet" hidden>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="readTitle">
@@ -1694,6 +1790,24 @@ var HBYID = {}; HYMN.forEach(function(h){ HBYID[h.id] = h; });
 function $(s, r){ return (r || document).querySelector(s); }
 function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
 function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(ch){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch]; }); }
+var CHOSUNG_LIST = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+function chosungOf(s){
+  var out = '';
+  for(var i = 0; i < s.length; i++){
+    var code = s.charCodeAt(i);
+    if(code >= 0xAC00 && code <= 0xD7A3) out += CHOSUNG_LIST.charAt(Math.floor((code - 0xAC00) / 588));
+    else out += s.charAt(i);
+  }
+  return out;
+}
+/* 시편만 ‘편’, 나머지 성경은 ‘장’으로 통일 (v1.5.0) */
+function chLabel(book, ch){ return book + ' ' + ch + (book === '시편' ? '편' : '장'); }
+function fixChLabel(label){
+  var s = String(label == null ? '' : label).trim();
+  if(!s) return '성경';
+  var m = /^(.+?)\s*(\d+)\s*(?:편|장)\s*$/.exec(s);
+  return m ? chLabel(m[1].trim(), m[2]) : s;
+}
 
 var PFX = 'ezra_';
 var HLS = ['green', 'yellow', 'blue', 'pink'];
@@ -1819,7 +1933,7 @@ function currentCreed(){ return DEV.apostles[state.creed] || DEV.apostles[0]; }
 function currentReading(){ return DEV.readings[state.reading] || DEV.readings[0]; }
 function chapterText(){
   var c = CH[state.ch]; if(!c) return '';
-  var out = [c.book + ' ' + c.ch + '장'];
+  var out = [chLabel(c.book, c.ch)];
   c.verses.forEach(function(v){ out.push(v[0] + '절. ' + v[1]); });
   return out.join('\n');
 }
@@ -1927,7 +2041,7 @@ function buildChapterSelect(){
       html += '<optgroup label="' + esc(c.book) + '">';
       cur = c.book;
     }
-    html += '<option value="' + esc(c.id) + '">' + esc(c.book) + ' ' + c.ch + '장</option>';
+    html += '<option value="' + esc(c.id) + '">' + esc(chLabel(c.book, c.ch)) + '</option>';
   });
   html += '</optgroup>';
   sel.innerHTML = html;
@@ -1943,8 +2057,8 @@ function updateBottomBar(){
   var c = CH[state.ch]; if(!c) return;
   var prev = DATA.chapters[c.order - 1], next = DATA.chapters[c.order + 1];
   var bp = $('#bbPrev'), bn = $('#bbNext');
-  if(bp){ bp.disabled = !prev; var pl = $('#bbPrevLbl'); if(pl) pl.textContent = prev ? prev.book + ' ' + prev.ch + '장' : '처음 장'; }
-  if(bn){ bn.disabled = !next; var nl = $('#bbNextLbl'); if(nl) nl.textContent = next ? next.book + ' ' + next.ch + '장' : '마지막 장'; }
+  if(bp){ bp.disabled = !prev; var pl = $('#bbPrevLbl'); if(pl) pl.textContent = prev ? chLabel(prev.book, prev.ch) : '처음 장'; }
+  if(bn){ bn.disabled = !next; var nl = $('#bbNextLbl'); if(nl) nl.textContent = next ? chLabel(next.book, next.ch) : '마지막 장'; }
 }
 
 function renderChapter(id){
@@ -1962,7 +2076,7 @@ function renderChapter(id){
 
   var prev = DATA.chapters[c.order - 1], next = DATA.chapters[c.order + 1];
   var isRead = !!readM[c.id];
-  var h = '<header class="chead"><div class="chead-top"><div><p class="ceyebrow">성경전서 개역한글판 · KJV</p><h2 class="ctitle">' + esc(c.book) + ' ' + c.ch + '장</h2></div>'
+  var h = '<header class="chead"><div class="chead-top"><div><p class="ceyebrow">성경전서 개역한글판 · KJV</p><h2 class="ctitle">' + esc(chLabel(c.book, c.ch)) + '</h2></div>'
     + '<button type="button" class="rdhead" data-read="' + esc(c.id) + '" aria-pressed="' + (isRead ? 'true' : 'false') + '"><span class="rdbox" aria-hidden="true">✓</span><span class="rdtext">' + (isRead ? '읽음 완료' : '이 장 읽음') + '</span></button></div>';
   if(c.note) h += '<p class="cnote">' + esc(c.note) + '</p>';
   h += '</header><div class="vlist">';
@@ -1989,13 +2103,14 @@ function renderChapter(id){
     h += '</div></div>';
   });
   h += '</div><div class="chfoot">';
-  h += prev ? '<button type="button" class="chprev">‹ ' + esc(prev.book) + ' ' + prev.ch + '장</button>' : '<span></span>';
-  h += next ? '<button type="button" class="chnext">' + esc(next.book) + ' ' + next.ch + '장 ›</button>' : '<span></span>';
+  h += prev ? '<button type="button" class="chprev">‹ ' + esc(chLabel(prev.book, prev.ch)) + '</button>' : '<span></span>';
+  h += next ? '<button type="button" class="chnext">' + esc(chLabel(next.book, next.ch)) + ' ›</button>' : '<span></span>';
   h += '</div>';
   $('#chapter').innerHTML = h;
   updateBottomBar();
   TTS.sync();
   updateRecChapterLabel();
+  updateFinderNow();
 }
 
 function goRel(d){
@@ -2099,6 +2214,166 @@ function jumpToRef(ref){
     el.classList.add('flash');
     setTimeout(function(){ el.classList.remove('flash'); }, 1950);
     selectVerse(el, true);
+  }
+}
+
+/* ══ v1.5.0: 초간편 성경 찾기 (원탭 버튼 · 찾기 시트 · 본문 단어 검색) ══ */
+var OT_BOOKS = {'창세기':1,'출애굽기':1,'레위기':1,'민수기':1,'신명기':1,'여호수아':1,'사사기':1,'룻기':1,'사무엘상':1,'사무엘하':1,'열왕기상':1,'열왕기하':1,'역대상':1,'역대하':1,'에스라':1,'느헤미야':1,'에스더':1,'욥기':1,'시편':1,'잠언':1,'전도서':1,'아가':1,'이사야':1,'예레미야':1,'예레미야애가':1,'에스겔':1,'다니엘':1,'호세아':1,'요엘':1,'아모스':1,'오바댜':1,'요나':1,'미가':1,'나훔':1,'하박국':1,'스바냐':1,'학개':1,'스가랴':1,'말라기':1};
+var FBOOKS = [], finderTest = 'ot', lastFocusBeforeFinder = null;
+function buildFinderIndex(){
+  if(FBOOKS.length) return;
+  DATA.chapters.forEach(function(c){
+    var last = FBOOKS[FBOOKS.length - 1];
+    if(!last || last.book !== c.book){
+      var keys = [c.book, c.abbr, chosungOf(c.book), chosungOf(c.abbr)].filter(function(k, i, a){ return k && a.indexOf(k) === i; });
+      FBOOKS.push({ book: c.book, abbr: c.abbr, test: OT_BOOKS[c.book] ? 'ot' : 'nt', items: [], keys: keys });
+    }
+    FBOOKS[FBOOKS.length - 1].items.push(c);
+  });
+}
+function updateFinderNow(){
+  var el = $('#finderNow'), c = CH[state.ch];
+  if(el && c) el.textContent = chLabel(c.book, c.ch);
+}
+function finderBooksFor(test){ return FBOOKS.filter(function(b){ return b.test === test; }); }
+function buildFinderBooks(){
+  buildFinderIndex();
+  $$('#finderSheet .ftab').forEach(function(t){
+    var test = t.getAttribute('data-testament');
+    t.setAttribute('aria-selected', String(test === finderTest));
+    var cnt = $('.fcount', t);
+    if(cnt) cnt.textContent = String(finderBooksFor(test).reduce(function(n, b){ return n + b.items.length; }, 0));
+  });
+  var list = finderBooksFor(finderTest);
+  $('#finderBooks').innerHTML = list.map(function(b){
+    return '<section class="fbook" aria-label="' + esc(b.book) + '"><h4 class="fbook-h">' + esc(b.book) + '</h4><div class="fbook-grid">'
+      + b.items.map(function(c){
+          var cur = c.id === state.ch;
+          return '<button type="button" class="fch' + (cur ? ' cur' : '') + '" data-fgo="' + esc(c.id) + '" aria-label="' + esc(chLabel(c.book, c.ch)) + (cur ? ' (지금 보는 중)' : '') + '">' + esc(chLabel(c.book, c.ch)) + '</button>';
+        }).join('')
+      + '</div></section>';
+  }).join('');
+}
+function finderNorm(q){ return String(q || '').replace(/\s+/g, ''); }
+function finderBookMatches(nq){
+  var hits = [], maxLen = 0;
+  FBOOKS.forEach(function(b){
+    var len = -1;
+    if(nq.length <= b.book.length && b.book.indexOf(nq) === 0) len = nq.length;
+    if(nq.length <= b.abbr.length && nq.length >= 2 && b.abbr.indexOf(nq) === 0) len = Math.max(len, nq.length);
+    b.keys.forEach(function(k){ if(k && nq.indexOf(k) === 0) len = Math.max(len, k.length); });
+    if(len > 0){ hits.push({ b: b, len: len }); if(len > maxLen) maxLen = len; }
+  });
+  return hits.filter(function(h){ return h.len === maxLen; }).map(function(h){ return { b: h.b, rest: nq.slice(h.len) }; });
+}
+function finderWordHits(qRaw){
+  var needle = String(qRaw || '').trim();
+  if(!needle) return { total: 0, items: [] };
+  var isLatin = /^[\x20-\x7E]+$/.test(needle) && /[A-Za-z]/.test(needle);
+  var nl = needle.toLowerCase(), total = 0, items = [], CAP = 15;
+  DATA.chapters.forEach(function(c){
+    c.verses.forEach(function(vv){
+      var hay = isLatin ? vv[2] : vv[1];
+      if(!hay) return;
+      var i = hay.toLowerCase().indexOf(nl);
+      if(i >= 0){
+        total++;
+        if(items.length < CAP) items.push({ ref: c.abbr + c.ch + ':' + vv[0], label: c.book + ' ' + c.ch + ':' + vv[0], text: hay, i: i, len: needle.length });
+      }
+    });
+  });
+  return { total: total, items: items };
+}
+function runFinderSearch(){
+  var box = $('#finderRes'); if(!box) return;
+  var qRaw = $('#finderQ').value.trim();
+  $('#finderQClear').hidden = !qRaw;
+  if(!qRaw){ box.hidden = true; box.innerHTML = ''; return; }
+  var nq = finderNorm(qRaw);
+  var chGroups = [], note = '', isRefQuery = false;
+  var hits = finderBookMatches(nq);
+  if(hits.length){
+    var rest = hits[0].rest;
+    if(rest === ''){
+      isRefQuery = true;
+      hits.forEach(function(h){ chGroups = chGroups.concat(h.b.items); });
+    } else if(/^\d+(?:장|편)?$/.test(rest)){
+      isRefQuery = true;
+      var num = parseInt(rest, 10);
+      hits.forEach(function(h){
+        h.b.items.forEach(function(c){ if(c.ch === num && chGroups.indexOf(c) < 0) chGroups.push(c); });
+      });
+      if(!chGroups.length){
+        note = esc(hits[0].b.book) + ' ' + num + (hits[0].b.book === '시편' ? '편' : '장') + '은 아직 수록 전이에요. 지금 수록된 ' + esc(hits[0].b.book) + ' 장입니다.';
+        hits.forEach(function(h){ chGroups = chGroups.concat(h.b.items); });
+      }
+    } else {
+      hits = [];
+    }
+  }
+  if(!isRefQuery && /^\d+$/.test(nq)){
+    var onlyNum = parseInt(nq, 10);
+    DATA.chapters.forEach(function(c){ if(c.ch === onlyNum) chGroups.push(c); });
+    if(chGroups.length) isRefQuery = true;
+  }
+  var html = '';
+  if(note) html += '<p class="finder-empty">' + note + '</p>';
+  if(chGroups.length){
+    html += '<div class="fgroup"><p class="fgroup-h">장 바로 가기</p><div class="fres-list">'
+      + chGroups.map(function(c){
+          return '<button type="button" class="fgo" data-fgo="' + esc(c.id) + '"><span class="fgo-ch">' + esc(chLabel(c.book, c.ch)) + '</span><span class="fgo-sub">' + c.verses.length + '절 · 열기 ›</span></button>';
+        }).join('') + '</div></div>';
+  }
+  var words = isRefQuery ? { total: 0, items: [] } : finderWordHits(qRaw);
+  if(words.total){
+    html += '<div class="fgroup"><p class="fgroup-h">본문에서 ‘' + esc(qRaw) + '’ <b>' + words.total + '</b>절'
+      + (words.total > words.items.length ? ' <span>(상위 ' + words.items.length + '건)</span>' : '') + '</p><div class="flist">'
+      + words.items.map(function(w){
+          var s = Math.max(0, w.i - 24), e = Math.min(w.text.length, w.i + w.len + 44);
+          var snip = (s > 0 ? '…' : '') + esc(w.text.slice(s, w.i)) + '<mark>' + esc(w.text.slice(w.i, w.i + w.len)) + '</mark>' + esc(w.text.slice(w.i + w.len, e)) + (e < w.text.length ? '…' : '');
+          return '<button type="button" class="fres" data-fref="' + esc(w.ref) + '"><span class="fref">' + esc(w.label) + '</span><span class="ftext">' + snip + '</span></button>';
+        }).join('') + '</div></div>';
+  }
+  if(!chGroups.length && !words.total && !note){
+    html += '<p class="finder-empty">‘' + esc(qRaw) + '’에 맞는 책·장이나 본문 단어를 찾지 못했어요.<br>책 이름(예: 시편, 시23, ㅅㅍ)이나 본문 단어(예: 목자, 사랑, 평안)로 찾아보세요.</p>';
+  }
+  box.innerHTML = html;
+  box.hidden = false;
+}
+function openFinderSheet(){
+  lastFocusBeforeFinder = document.activeElement;
+  buildFinderIndex();
+  var c = CH[state.ch];
+  finderTest = (c && !OT_BOOKS[c.book]) ? 'nt' : 'ot';
+  buildFinderBooks();
+  var q = $('#finderQ');
+  q.value = ''; $('#finderQClear').hidden = true;
+  var box = $('#finderRes'); box.innerHTML = ''; box.hidden = true;
+  $('#finderSheet').hidden = false;
+  document.body.classList.add('no-scroll');
+  try{ q.focus(); }catch(e){}
+}
+function closeFinderSheet(){
+  var sh = $('#finderSheet'); if(!sh || sh.hidden) return;
+  sh.hidden = true;
+  if($('#readSheet').hidden) document.body.classList.remove('no-scroll');
+  if(lastFocusBeforeFinder){ try{ lastFocusBeforeFinder.focus(); }catch(e){} }
+}
+function jumpToChapter(cid, ref){
+  if(!CH[cid]) return;
+  closeFinderSheet();
+  showTab('bible', true);
+  if(state.ch !== cid) renderChapter(cid);
+  if(ref){
+    var el = findVerseEl(ref);
+    if(el){
+      el.scrollIntoView({ block: 'center' });
+      el.classList.add('flash');
+      setTimeout(function(){ el.classList.remove('flash'); }, 1950);
+      selectVerse(el, true);
+    }
+  } else {
+    window.scrollTo(0, 0);
   }
 }
 
@@ -2595,7 +2870,7 @@ function fmtRecDate(ts){
   var d = new Date(ts || Date.now());
   return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
 }
-function recChapterNow(){ var c = CH[state.ch]; return c ? (c.book + ' ' + c.ch + '편') : '성경'; }
+function recChapterNow(){ var c = CH[state.ch]; return c ? chLabel(c.book, c.ch) : '성경'; }
 function recExt(mime){
   var m = String(mime || '').toLowerCase();
   if(m.indexOf('mp4') >= 0 || m.indexOf('m4a') >= 0) return 'm4a';
@@ -2606,7 +2881,7 @@ function recExt(mime){
 function recFileName(rec){
   var d = new Date(rec.createdAt || Date.now());
   var ymd = '' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate());
-  var ch = String(rec.bookChapter || '성경').replace(/\s+/g, '').replace(/[\\/:*?"<>|]/g, '');
+  var ch = String(fixChLabel(rec.bookChapter || '성경')).replace(/\s+/g, '').replace(/[\\/:*?"<>|]/g, '');
   return '무지개교회_' + ch + '_' + ymd + '.' + recExt(rec.mimeType || (rec.blob && rec.blob.type));
 }
 function findRec(id){
@@ -2826,7 +3101,7 @@ function syncRecUI(){
 function buildRecCard(rec, url){
   var dur = rec.durationSec ? fmtClock(rec.durationSec) : '';
   var meta = fmtRecDate(rec.createdAt) + (dur ? ' · ' + dur : '');
-  var ch = rec.bookChapter || '성경';
+  var ch = fixChLabel(rec.bookChapter || '성경');
   return '<article class="recitem" data-rid="' + esc(rec.id) + '">'
     + '<div class="recitem-top"><span class="recitem-ch">' + esc(ch) + '</span>'
     + '<span class="recitem-meta">' + esc(meta) + '</span></div>'
@@ -2892,7 +3167,7 @@ function shareRec(id){
     return;
   }
   try{
-    navigator.share({ files: [file], title: '무지개교회 성경 읽기 · ' + (rec.bookChapter || '녹음'), text: (rec.bookChapter || '성경') + ' 말씀 녹음' })
+    navigator.share({ files: [file], title: '무지개교회 성경 읽기 · ' + (rec.bookChapter ? fixChLabel(rec.bookChapter) : '녹음'), text: fixChLabel(rec.bookChapter || '성경') + ' 말씀 녹음' })
       .catch(function(err){
         if(err && err.name === 'AbortError') return;
         showTtsNote('공유 창을 열지 못했어요. ‘⬇ 저장’을 눌러 파일을 받은 뒤 카톡·드라이브 등으로 보내 주세요.');
@@ -2991,6 +3266,32 @@ function wire(){
   });
   document.addEventListener('keydown', function(e){
     if((e.key === 'Escape' || e.keyCode === 27) && !$('#readSheet').hidden) closeReadSheet();
+  });
+
+  /* 초간편 성경 찾기 (v1.5.0) */
+  $('#finderOpen').addEventListener('click', openFinderSheet);
+  $('#finderClose').addEventListener('click', closeFinderSheet);
+  $('#finderSheet').addEventListener('click', function(e){
+    if(e.target === this){ closeFinderSheet(); return; }
+    var b;
+    if((b = e.target.closest('[data-fgo]'))){ jumpToChapter(b.getAttribute('data-fgo'), null); return; }
+    if((b = e.target.closest('[data-fref]'))){ var fr = b.getAttribute('data-fref'); closeFinderSheet(); jumpToRef(fr); return; }
+    if((b = e.target.closest('.ftab'))){ finderTest = b.getAttribute('data-testament'); buildFinderBooks(); return; }
+  });
+  $('#finderQ').addEventListener('input', runFinderSearch);
+  $('#finderQClear').addEventListener('click', function(){
+    var fq = $('#finderQ'); fq.value = ''; $('#finderQClear').hidden = true; runFinderSearch(); try{ fq.focus(); }catch(e){}
+  });
+  $('#finderQ').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      runFinderSearch();
+      var first = $('#finderRes .fgo');
+      if(first) jumpToChapter(first.getAttribute('data-fgo'), null);
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if((e.key === 'Escape' || e.keyCode === 27) && !$('#finderSheet').hidden) closeFinderSheet();
   });
 
   /* 예배 탭 */
@@ -3188,6 +3489,7 @@ buildHymnChips();
 buildHymns();
 buildMission();
 buildReadSheet();
+buildFinderIndex();
 renderWorship();
 syncBulletinPray();
 renderVision();
